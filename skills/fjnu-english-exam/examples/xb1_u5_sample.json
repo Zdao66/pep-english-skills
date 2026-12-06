@@ -1,0 +1,390 @@
+{
+  "eyebrow": "人教版（2019）高中英语 · 选择性必修第一册 Unit 5 同步专练",
+  "title": "仿福建师大附中第Ⅱ卷基础与语法专练（选必一 Unit 5）",
+  "meta": "单元主题：Working the Land　　满分：70 分　　建议用时：35–40 分钟",
+  "show_student_info": false,
+  "answer_title": "参考答案与解析",
+  "sections": [
+    {
+      "type": "single_sentence",
+      "heading": "I. 根据所给首字母或中文提示写出正确的单词来完成句子，或进行单句语法填空。（共 25 小题；每小题 1 分，共 25 分）",
+      "items": [
+        {
+          "num": 1,
+          "stem": "Facing a severe global food s________________, agricultural scientists are working around the clock to breed high-yielding crops that can survive extreme weather.",
+          "ans": "shortage",
+          "exp": "考查首字母拼写与名词。由不定冠词 a 及 global food 可知填名词 shortage（短缺；不足）。"
+        },
+        {
+          "num": 2,
+          "stem": "Rather than waiting passively for outside aid, the local government took immediate measures to t________________ the severe water crisis in the region.",
+          "ans": "tackle",
+          "exp": "考查首字母拼写与动词原形。to 后接动词原形，tackle the crisis 为本单元核心搭配，意为“应对/解决危机”。"
+        },
+        {
+          "num": 3,
+          "stem": "The introduction of smart greenhouse technology has greatly b________________ tomato production, helping local farmers double their annual income.",
+          "ans": "boosted",
+          "exp": "考查首字母拼写与现在完成时。has greatly ______ 需用动词过去分词，boost（提高；促进）的过去分词为 boosted。"
+        },
+        {
+          "num": 4,
+          "stem": "It took several rounds of field trials to c________________ skeptical farmers that the new drought-resistant seed was worth investing in.",
+          "ans": "convince",
+          "exp": "考查首字母拼写与固定搭配。convince sb. that... 意为“使某人确信……”，不定式 to 后用动词原形。"
+        },
+        {
+          "num": 5,
+          "stem": "Unlike c________________ farming, which relies heavily on synthetic chemicals, organic agriculture emphasizes natural soil renewal and biodiversity.",
+          "ans": "conventional",
+          "exp": "考查首字母拼写与形容词。与后文 organic agriculture（有机农业）形成对比，填 conventional（传统的；惯例的）。"
+        },
+        {
+          "num": 6,
+          "stem": "Through decades of i________________ effort and countless laboratory experiments, the research team finally cracked the genetic code of the crop disease.",
+          "ans": "intense",
+          "exp": "考查首字母拼写与形容词。修饰名词 effort，intense effort 为本单元核心搭配，意为“巨大的/不懈的努力”。"
+        },
+        {
+          "num": 7,
+          "stem": "Despite having o________________ numerous technical obstacles in the early stages, the engineers still face the challenge of reducing manufacturing costs.",
+          "ans": "overcome",
+          "exp": "考查首字母拼写与不规则动词过去分词。having + 过去分词为动名词完成式；overcome 过去式为 overcame，过去分词仍为 overcome（克服）。"
+        },
+        {
+          "num": 8,
+          "stem": "China's d________________ consumption of organic produce has risen steadily in recent years as urban families pay greater attention to food safety.",
+          "ans": "domestic",
+          "exp": "考查首字母拼写与形容词。domestic consumption 为本单元核心短语，意为“国内消费”。"
+        },
+        {
+          "num": 9,
+          "stem": "The new rural revitalization programme is specifically designed to a________________ poverty in remote mountainous areas by developing eco-tourism.",
+          "ans": "alleviate",
+          "exp": "考查首字母拼写与动词原形。alleviate poverty 为本单元核心高频搭配，意为“缓解贫困”。"
+        },
+        {
+          "num": 10,
+          "stem": "Compared with fast food that offers mostly empty calories, whole grains and fresh vegetables are far more n________________ and beneficial to human health.",
+          "ans": "nutritious",
+          "exp": "考查首字母拼写与词义辨析。修饰食物“有营养的”用 nutritious（注意区分 nutritional 意为“营养学的；与营养有关的”）。"
+        },
+        {
+          "num": 11,
+          "stem": "Organic farmers avoid using synthetic chemical ________________ (杀虫剂) that kill helpful insects and harm the soil.",
+          "ans": "pesticides",
+          "exp": "考查中文提示拼写与名词复数。由定语从句谓语动词 kill（复数）可知先行词用复数 pesticides。"
+        },
+        {
+          "num": 12,
+          "stem": "As oil reserves decline, clean hydrogen power is widely regarded as a promising ________________ (可供替代的选择) to traditional fuels.",
+          "ans": "alternative",
+          "exp": "考查中文提示拼写与固定搭配。an/a ... alternative to... 意为“……的可供替代的选择”，单数。"
+        },
+        {
+          "num": 13,
+          "stem": "Many experts used to make the ________________ (assume) that self-pollinating plants could not be developed into high-yielding hybrids.",
+          "ans": "assumption",
+          "exp": "考查词性转换。冠词 the 后接名词，make the assumption that...（做出……假设），故填 assumption。"
+        },
+        {
+          "num": 14,
+          "stem": "As a result of the rapid ________________ (expand) of urban areas, large amounts of fertile farmland have been turned into residential buildings.",
+          "ans": "expansion",
+          "exp": "考查词性转换。形容词 rapid 后接名词，expand 的名词形式为 expansion（扩张；扩大）。"
+        },
+        {
+          "num": 15,
+          "stem": "In the past few decades, the average annual ________________ (consume) of grain per person has changed alongside rising living standards.",
+          "ans": "consumption",
+          "exp": "考查词性转换。形容词 annual 后接名词，consume 的名词形式为 consumption（消费；消耗）。"
+        },
+        {
+          "num": 16,
+          "stem": "The ocean reaches a ________________ (deep) of more than 10,000 metres in the Mariana Trench, where sunlight can never penetrate.",
+          "ans": "depth",
+          "exp": "考查词性转换。a depth of... 意为“……的深度”，deep 的名词形式为 depth。"
+        },
+        {
+          "num": 17,
+          "stem": "Soil is not lifeless dirt; it contains millions of tiny ________________ (bacterium) and insects that help break down organic waste.",
+          "ans": "bacteria",
+          "exp": "考查不规则名词复数。millions of 后用复数，本单元重点不规则复数 bacterium → bacteria。"
+        },
+        {
+          "num": 18,
+          "stem": "Though the two agricultural models look similar on the surface, they operate on ________________ (entire) different principles.",
+          "ans": "entirely",
+          "exp": "考查词性转换。修饰形容词 different 需用副词 entirely（完全地；彻底地）。"
+        },
+        {
+          "num": 19,
+          "stem": "Deeply ________________ (convince) of the potential of seawater rice, the research team moved their experimental base to the salty coastal land.",
+          "ans": "convinced",
+          "exp": "考查非谓语动词作状语。源于 be convinced of（确信……），省略 be 后用过去分词 convinced 作原因状语。"
+        },
+        {
+          "num": 20,
+          "stem": "________________ (devote) himself to modern agriculture, the young scientist spends most of his time in the fields rather than in the office.",
+          "ans": "Devoting",
+          "exp": "考查非谓语动词作状语。主句主语 the young scientist 与 devote 为主动关系且后接宾语 himself，用现在分词 Devoting（对比 Devoted to... 不带 himself），注意句首大写。"
+        },
+        {
+          "num": 21,
+          "stem": "It __________________ (estimate) that over 60 percent of the rice consumed in China today is generated from Yuan's hybrid strains.",
+          "ans": "is estimated",
+          "exp": "考查固定句型与被动语态。It is estimated that...（据估计……）为本单元高频主语从句句型，由 today 知用一般现在时被动。"
+        },
+        {
+          "num": 22,
+          "stem": "________________ amazed the international scientific community most was that Yuan Longping still considered himself a humble farmer despite his immense fame.",
+          "ans": "What",
+          "exp": "考查主语从句引导词（本单元核心语法）。从句 ______ amazed ... most 缺少主语且表“……的事情”，填 What，注意句首大写。"
+        },
+        {
+          "num": 23,
+          "stem": "________________ organic farming can completely meet the massive food demand of the world's growing population remains a subject of heated debate.",
+          "ans": "Whether",
+          "exp": "考查主语从句引导词（本单元核心语法）。由 remains a subject of heated debate 知从句表“是否”，且位于句首只能用 Whether，不可用 If。"
+        },
+        {
+          "num": 24,
+          "stem": "________________ the new irrigation method has doubled crop yields in this dry valley is an encouraging sign for farmers across the province.",
+          "ans": "That",
+          "exp": "考查主语从句引导词（本单元核心语法）。主语从句句意和结构均完整，用 That 引导且位于句首不可省略。"
+        },
+        {
+          "num": 25,
+          "stem": "The heavy use of artificial chemicals harms the soil, which ________________ turn reduces the nutritional value of the crops grown in it.",
+          "ans": "in",
+          "exp": "考查固定介词短语。in turn 为本单元核心短语，意为“相应地；转而”。"
+        }
+      ]
+    },
+    {
+      "type": "phrase_box",
+      "heading": "II. 根据句意从方框中选出合适的动词短语并用其适当形式完成句子。（共 8 小题；每小题 1.5 分，共 12 分）",
+      "note": "（注：方框中有一个多余短语，每个短语限用一次）",
+      "box": [
+        [
+          "devote ... to",
+          "be comprised of",
+          "convince ... of"
+        ],
+        [
+          "switch to",
+          "be rooted in",
+          "keep ... free of"
+        ],
+        [
+          "turn ... into",
+          "yield to",
+          "care little for"
+        ]
+      ],
+      "items": [
+        {
+          "num": 26,
+          "stem": "The agricultural research institute __________________________ three specialized departments: crop genetics, soil science, and smart irrigation.",
+          "ans": "is comprised of",
+          "exp": "意为“由……组成”。陈述客观事实且主语为单数，填 is comprised of。"
+        },
+        {
+          "num": 27,
+          "stem": "After graduating from university, the young agronomist decided ________________ his whole life ____________ developing drought-tolerant wheat.",
+          "ans": "to devote ... to",
+          "exp": "decide to do sth. + devote ... to doing sth.（把……献给/致力于……），填 to devote ... to。"
+        },
+        {
+          "num": 28,
+          "stem": "Moving away from synthetic chemicals, more and more orchards in this county __________________________ organic farming methods over the past five years.",
+          "ans": "have switched to",
+          "exp": "意为“转向；改用”。由时间状语 over the past five years 及复数主语 orchards 知用现在完成时 have switched to。"
+        },
+        {
+          "num": 29,
+          "stem": "Through decades of tireless fieldwork, Chinese scientists have successfully ________________ vast stretches of barren desert ____________ fertile farmland.",
+          "ans": "turned ... into",
+          "exp": "turn ... into（把……变为……）。前面已有助动词 have，填过去分词 turned ... into。"
+        },
+        {
+          "num": 30,
+          "stem": "Crop rotation and natural compost are widely used by organic farmers ________________ the soil ________________ harmful synthetic chemicals.",
+          "ans": "to keep ... free of",
+          "exp": "keep ... free of（使……免受……）。此处用不定式作目的状语，填 to keep ... free of。"
+        },
+        {
+          "num": 31,
+          "stem": "Despite facing repeated failures and harsh criticism, the pioneering researcher refused __________________________ despair and kept refining his experiment.",
+          "ans": "to yield to",
+          "exp": "考查熟词生义短语 yield to（屈服于；向……让步）。refuse to do sth.，故填 to yield to。"
+        },
+        {
+          "num": 32,
+          "stem": "Unlike celebrities who chase fame and wealth, the elderly botanist __________________________ luxury and still wears simple clothes bought from local markets.",
+          "ans": "cares little for",
+          "exp": "care little for（几乎不在乎……，本单元课文高频短语）。由 wears 知用一般现在时第三人称单数 cares little for。"
+        },
+        {
+          "num": 33,
+          "stem": "At last month's conference, by presenting solid harvest data, the agricultural team finally ________________ the skeptical officials ____________ the value of the new strain.",
+          "ans": "convinced ... of",
+          "exp": "convince sb. of sth.（使某人确信某事）。由 At last month's conference 知用一般过去时 convinced ... of。"
+        }
+      ]
+    },
+    {
+      "type": "complete_sentence",
+      "heading": "III. 根据中文意思完成句子。（共 12 小题；每小题 1.5 分，共 18 分）",
+      "items": [
+        {
+          "num": 34,
+          "en": "Although he has achieved worldwide fame as a leading scientist, ____________ ____________, he still regards himself as an ordinary farmer.",
+          "cn": "尽管作为一名顶尖科学家他享誉世界，但**在内心深处**，他仍然认为自己只是一名普通农民。",
+          "ans": "deep down",
+          "exp": "本单元核心短语 deep down（在内心深处；本质上）。"
+        },
+        {
+          "num": 35,
+          "en": "Many beginners think organic farming simply means letting crops grow naturally without care, but that is ____________ ____________ ____________ ____________.",
+          "cn": "许多初学者认为有机农业仅仅意味着放任作物自然生长而不加照料，但事实**远非如此**。",
+          "ans": "far from the case",
+          "exp": "本单元课文原句经典词块 far from the case（远非如此）。"
+        },
+        {
+          "num": 36,
+          "en": "Yuan Longping's hybrid rice has benefited millions of people ____________ ____________ ____________ ____________, earning him universal admiration.",
+          "cn": "袁隆平的杂交水稻造福了**国内外的**数百万人，为他赢得了普遍赞誉。",
+          "ans": "at home and abroad",
+          "exp": "本单元核心短语 at home and abroad（在国内外）。"
+        },
+        {
+          "num": 37,
+          "en": "Faced with increasingly scarce freshwater resources, farmers in arid regions ____________ ____________ ____________ ____________ ____________ adopt drip irrigation technology.",
+          "cn": "面对日益匮乏的淡水资源，干旱地区的农民**别无选择，只能**采用滴灌技术。（使用 alternative）",
+          "ans": "have no alternative but to",
+          "exp": "have no alternative but to do sth. 意为“别无选择只能做某事”，陈述客观现实用一般现在时。"
+        },
+        {
+          "num": 38,
+          "en": "Through years of tireless research, the young scientists finally ____________ ____________ ____________ ____________ ____________ by growing rice in desert soil.",
+          "cn": "经过多年的不懈研究，年轻科学家们通过在沙漠土壤中种出水稻，终于**将他们的构想变为现实**。（使用 vision 与 reality）",
+          "ans": "turned their vision into reality / made their vision a reality",
+          "exp": "本单元核心词汇 vision（构想）与 reality（现实），由 finally 及语境用一般过去时，两种表达均正确。"
+        },
+        {
+          "num": 39,
+          "en": "Before launching the organic farm project, the team studied the local soil quality and climate conditions ____________ ____________.",
+          "cn": "在启动有机农场项目之前，团队**深入地**研究了当地的土壤质量和气候条件。",
+          "ans": "in depth",
+          "exp": "本单元重点名词 depth 的核心搭配 in depth（深入地；全面地）。"
+        },
+        {
+          "num": 40,
+          "en": "Rather than sitting idle ____________ ____________ ____________, the retired professor spends his spare hours tending to his small vegetable garden.",
+          "cn": "这位退休教授没有**在闲暇时**无所事事，而是把空闲时间用来照料他的小菜园。（使用 leisure）",
+          "ans": "at his leisure",
+          "exp": "本单元核心名词 leisure 的经典搭配 at one's leisure（在某人空闲/闲暇时）。"
+        },
+        {
+          "num": 41,
+          "en": "The scientist designed the entire breeding plan ____________ ____________ ____________ ____________ hybrid vigour could be preserved across generations.",
+          "cn": "这位科学家**在……的假设基础上**设计了整个育种方案，即杂交优势可以代代保留。",
+          "ans": "on the assumption that",
+          "exp": "on the assumption that...（假定……；在……的假设下），后接同位语从句。"
+        },
+        {
+          "num": 42,
+          "en": "____________ ____________ ____________ ____________ is how we can boost grain output without causing long-term harm to the environment.",
+          "cn": "**最让我们担忧的**是如何在不对环境造成长期伤害的情况下提高粮食产量。（主语从句）",
+          "ans": "What concerns us most",
+          "exp": "仿照本单元课文主语从句 What concerned him most was that...，主语为 What 引导的主语从句，谓语用单数 concerns，注意句首大写。（亦接受 What worries us most）"
+        },
+        {
+          "num": 43,
+          "en": "____________ ____________ ____________ ____________ ____________ the global demand remains a key topic at the international agricultural forum.",
+          "cn": "**有机农业能否满足**全球需求仍是国际农业论坛上的一个核心议题。（主语从句）",
+          "ans": "Whether organic farming can meet",
+          "exp": "考查 Whether 引导的主语从句，位于句首不可用 If。（亦接受 satisfy 替换 meet）"
+        },
+        {
+          "num": 44,
+          "en": "____________ ____________ ____________ ____________ farmers (should) balance crop yields with long-term soil health.",
+          "cn": "**极其重要的是**，农民要在作物产量与土壤长期健康之间取得平衡。（使用 essential）",
+          "ans": "It is essential that",
+          "exp": "考查 It 作形式主语的主语从句句型 It is essential that sb. (should) do sth.（从句用虚拟语气）。"
+        },
+        {
+          "num": 45,
+          "en": "____________ ____________ ____________ such enormous difficulties impressed everyone who visited the experimental rice fields.",
+          "cn": "**他们是如何克服**如此巨大困难的，给每一位参观试验稻田的人都留下了深刻印象。（主语从句，使用 overcome）",
+          "ans": "How they overcame",
+          "exp": "考查 How 引导的主语从句，结合主句过去时 impressed 及不规则动词变化 overcome → overcame。"
+        }
+      ]
+    },
+    {
+      "type": "grammar_cloze",
+      "heading": "IV. 语篇语法填空。（共 10 小题；每小题 1.5 分，共 15 分）",
+      "note": "阅读下面材料，在空白处填入 1 个适当的单词或括号内单词的正确形式。",
+      "paragraphs": [
+        "For centuries, vast stretches of salty and alkaline land along China's coast were considered completely useless for growing grain. However, {46} seemed impossible to earlier generations is now becoming a vibrant reality thanks to decades of agricultural innovation.",
+        "Inspired by Yuan Longping's lifelong dream of turning barren coastal land into fertile fields, teams of Chinese researchers have devoted themselves to {47} (breed) salt-tolerant rice, commonly known as \"seawater rice\". Unlike conventional crops that quickly die in salty soil, these special strains can survive in harsh conditions {48} most plants fail to grow.",
+        "Developing such crops required overcoming enormous difficulties. In the early stages, scientists had to test thousands of seed samples each year {49} (identify) those with the strongest resistance to salt and disease. Through years of field trials in provinces like Shandong and Xinjiang, yields have risen {50} (remarkable). In 2023, several demonstration bases {51} (report) an output exceeding 800 kilograms per mu, far higher than originally expected.",
+        "What makes seawater rice even more {52} (value) is its ecological benefit. Its deep roots help absorb excess salt, gradually {53} (improve) soil quality over time. In addition, growing rice in salty water naturally reduces pests, which cuts down the need for chemical pesticides. Today, {54} expansion of seawater rice not only boosts China's food security, but also offers practical {55} (solution) to countries facing similar agricultural challenges around the world."
+      ],
+      "answers": [
+        {
+          "num": 46,
+          "ans": "what",
+          "exp": "考查主语从句引导词（本单元核心语法）。______ seemed impossible to earlier generations 为主语从句，缺主语且表“……的事情”，填 what（前有逗号，小写）。"
+        },
+        {
+          "num": 47,
+          "ans": "breeding",
+          "exp": "考查非谓语动词。devote oneself to doing sth. 中 to 为介词，后接动名词 breeding。"
+        },
+        {
+          "num": 48,
+          "ans": "where",
+          "exp": "考查定语从句关系副词。先行词 conditions 表抽象地点/情形，定语从句中不缺主语或宾语，故填 where（= in which）。"
+        },
+        {
+          "num": 49,
+          "ans": "to identify",
+          "exp": "考查非谓语动词。此处用动词不定式 to identify 作目的状语，意为“为了识别/筛选出……”。"
+        },
+        {
+          "num": 50,
+          "ans": "remarkably",
+          "exp": "考查词性转换。修饰动词 risen 需用副词 remarkably（显著地）。"
+        },
+        {
+          "num": 51,
+          "ans": "reported",
+          "exp": "考查动词时态。由明确过去时间状语 In 2023 可知谓语动词用一般过去时 reported。"
+        },
+        {
+          "num": 52,
+          "ans": "valuable",
+          "exp": "考查词性转换。make sth. + adj. 结构，形容词 valuable（有价值的）作宾语补足语。"
+        },
+        {
+          "num": 53,
+          "ans": "improving",
+          "exp": "考查非谓语动词。现在分词 improving 作自然结果状语，逻辑主语与 improve 为主动关系。"
+        },
+        {
+          "num": 54,
+          "ans": "the",
+          "exp": "考查冠词。特指后置定语 of seawater rice 所限定的“海水稻的推广”，填定冠词 the。"
+        },
+        {
+          "num": 55,
+          "ans": "solutions",
+          "exp": "考查名词复数。solution 为可数名词，前无冠词且面向多个国家（countries），故用复数 solutions。"
+        }
+      ]
+    }
+  ]
+}
