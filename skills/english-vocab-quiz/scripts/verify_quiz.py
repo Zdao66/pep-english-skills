@@ -42,6 +42,8 @@ def verify(docx_path: Path, spec_path: Path):
 
     assert doc.paragraphs[0].text == spec["title"], f"标题不符：{doc.paragraphs[0].text}"
     assert len(doc.tables) == expected_tables, f"表格数不符：期望 {expected_tables}，实际 {len(doc.tables)}"
+    doc_grid = doc.sections[0]._sectPr.find(qn("w:docGrid"))
+    assert doc_grid is not None and doc_grid.get(qn("w:linePitch")) is None, "必须关闭节文档网格 linePitch"
 
     all_text = [p.text for p in doc.paragraphs] + [
         c.text for t in doc.tables for r in t.rows for c in r.cells
@@ -64,7 +66,8 @@ def verify(docx_path: Path, spec_path: Path):
         for r_i, (row, ent) in enumerate(zip(tbl.rows, entries)):
             assert row._tr.trPr.find(qn("w:cantSplit")) is not None, f"Page {t_idx+1} Row {r_i} 缺少 w:cantSplit"
             trH = row._tr.trPr.find(qn("w:trHeight"))
-            assert trH is not None and trH.get(qn("w:val")) == "620", "每行必须统一为 31pt (620 dxa)"
+            assert trH is not None and trH.get(qn("w:val")) == "620" and trH.get(qn("w:hRule")) == "exact", "每行必须固定为 31pt (620 dxa, exact)"
+            assert row.cells[1].paragraphs[0]._p.pPr.find(qn("w:snapToGrid")) is not None, f"Page {t_idx+1} Row {r_i} 缺少 snapToGrid=0"
             w_left = row.cells[2].text.strip()
             w_right = row.cells[5].text.strip()
             if w_left:

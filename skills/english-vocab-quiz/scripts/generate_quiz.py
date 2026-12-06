@@ -43,11 +43,11 @@ FONT_CN_HEAD = "黑体"
 
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 
-# 智能分页每页视觉行上限（每行 11.0mm / 31pt；保证绝不拆散同系多派生词，也不溢出页面）
-MAX_ROWS_PAGE1 = 21
-MAX_ROWS_NEXT = 22
-MAX_ANS_ROWS_PAGE1 = 22   # 双栏 => 第1页最多 44 题
-MAX_ANS_ROWS_NEXT = 24    # 双栏 => 后续每页最多 48 题
+# 智能分页每页视觉行上限（每行 11.0mm / 31pt；适配 Word 与 WPS 排版，绝不拆散同系多派生词）
+MAX_ROWS_PAGE1 = 19
+MAX_ROWS_NEXT = 20
+MAX_ANS_ROWS_PAGE1 = 20   # 双栏 => 第1页最多 40 题
+MAX_ANS_ROWS_NEXT = 22    # 双栏 => 后续每页最多 44 题
 
 
 def load_spec(spec_path: Path) -> dict:
@@ -243,6 +243,19 @@ def set_row_cant_split(row):
         trPr.append(OxmlElement("w:cantSplit"))
 
 
+def disable_snap_to_grid(p):
+    pPr = p._p.get_or_add_pPr()
+    snap = pPr.find(qn("w:snapToGrid"))
+    if snap is None:
+        snap = OxmlElement("w:snapToGrid")
+        pPr.append(snap)
+    snap.set(qn("w:val"), "0")
+    pf = p.paragraph_format
+    pf.space_before = Pt(0)
+    pf.space_after = Pt(0)
+    pf.line_spacing = 1.05
+
+
 def add_page_break_para(doc):
     p = doc.add_paragraph()
     pf = p.paragraph_format
@@ -251,6 +264,11 @@ def add_page_break_para(doc):
     pf.line_spacing = Pt(1)
     pf.page_break_before = True
     pPr = p._p.get_or_add_pPr()
+    snap = pPr.find(qn("w:snapToGrid"))
+    if snap is None:
+        snap = OxmlElement("w:snapToGrid")
+        pPr.append(snap)
+    snap.set(qn("w:val"), "0")
     rPr = pPr.find(qn("w:rPr"))
     if rPr is None:
         rPr = OxmlElement("w:rPr")
@@ -261,6 +279,7 @@ def add_page_break_para(doc):
             el = OxmlElement(tag)
             rPr.append(el)
         el.set(qn("w:val"), "2")
+    add_run(p, "", size=1.0)
     return p
 
 
@@ -327,7 +346,7 @@ def populate_boxed_table(doc, items: list, start_idx: int, end_idx: int):
 
     for r_i, ent in enumerate(entries):
         row = tbl.rows[r_i]
-        set_row_height(row, 31.0, "atLeast")
+        set_row_height(row, 31.0, "exact")
         set_row_cant_split(row)
 
         top_b = outer_solid if r_i == 0 else (inner_dash if ent["top_edge"] else None)
@@ -335,17 +354,20 @@ def populate_boxed_table(doc, items: list, start_idx: int, end_idx: int):
 
         for ci in range(6):
             c = row.cells[ci]
+            disable_snap_to_grid(c.paragraphs[0])
             if ci == 3:
                 set_cell_margins(c, top=0, bottom=0, left=0, right=0)
             else:
                 c.vertical_alignment = WD_ALIGN_VERTICAL.BOTTOM
                 if ci == 0:
-                    set_cell_margins(c, top=15, bottom=55, left=55, right=24)
+                    set_cell_margins(c, top=15, bottom=55, left=40, right=36)
+                elif ci == 1:
+                    set_cell_margins(c, top=15, bottom=55, left=44, right=24)
                 elif ci in (2, 5):
                     right_pad = 55 if ci == 5 else 24
                     set_cell_margins(c, top=15, bottom=40, left=24, right=right_pad)
                 else:
-                    set_cell_margins(c, top=15, bottom=55, left=24, right=24)
+                    set_cell_margins(c, top=15, bottom=55, left=32, right=24)
 
             left_b = outer_solid if ci == 0 else None
             right_b = outer_solid if ci == 5 else None
@@ -409,6 +431,7 @@ def build_answer_pages(doc, spec: dict):
                 cn_c, ce_c, cd_c = row.cells[base], row.cells[base + 1], row.cells[base + 2]
                 if idx >= e_idx:
                     for c in (cn_c, ce_c, cd_c):
+                        disable_snap_to_grid(c.paragraphs[0])
                         set_cell_margins(c, top=12, bottom=12, left=28, right=22)
                         set_cell_borders(c)
                     continue
@@ -420,8 +443,8 @@ def build_answer_pages(doc, spec: dict):
                 set_cell_margins(cn_c, top=12, bottom=12, left=28, right=22)
                 set_cell_borders(cn_c)
                 pn = cn_c.paragraphs[0]
+                disable_snap_to_grid(pn)
                 pn.alignment = WD_ALIGN_PARAGRAPH.RIGHT
-                pn.paragraph_format.space_after = Pt(0)
                 add_run(pn, f"{idx + 1}.", size=9.0, bold=True, color=BLACK)
 
                 if not derivs:
@@ -430,18 +453,18 @@ def build_answer_pages(doc, spec: dict):
                     set_cell_margins(ce_c, top=12, bottom=12, left=28, right=22)
                     set_cell_borders(ce_c)
                     pe = ce_c.paragraphs[0]
-                    pe.paragraph_format.space_after = Pt(0)
+                    disable_snap_to_grid(pe)
                     add_run(pe, ans, size=9.0, bold=True, color=BLACK)
                 else:
                     for c in (ce_c, cd_c):
                         set_cell_margins(c, top=12, bottom=12, left=28, right=22)
                         set_cell_borders(c)
                     pe = ce_c.paragraphs[0]
-                    pe.paragraph_format.space_after = Pt(0)
+                    disable_snap_to_grid(pe)
                     add_run(pe, ans, size=9.0, bold=True, color=BLACK)
 
                     pd = cd_c.paragraphs[0]
-                    pd.paragraph_format.space_after = Pt(0)
+                    disable_snap_to_grid(pd)
                     pd.paragraph_format.line_spacing = 1.15
                     for di, d in enumerate(derivs):
                         dpos, _, dans = d[0], d[1], d[2]
@@ -451,6 +474,7 @@ def build_answer_pages(doc, spec: dict):
                         add_run(pd, f" ({dpos})", size=8.0, italic=True, color=DARK_GRAY)
 
             cg = row.cells[3]
+            disable_snap_to_grid(cg.paragraphs[0])
             set_cell_margins(cg, top=0, bottom=0, left=0, right=0)
             set_cell_borders(cg)
             add_run(cg.paragraphs[0], "\u00A0", size=8.5, color=BLACK)
@@ -468,6 +492,14 @@ def build_docx(spec: dict, out_docx: Path):
     sec.header_distance = Cm(0.5)
     sec.footer_distance = Cm(0.5)
 
+    sectPr = sec._sectPr
+    old_grid = sectPr.find(qn("w:docGrid"))
+    if old_grid is not None:
+        sectPr.remove(old_grid)
+    doc_grid = OxmlElement("w:docGrid")
+    doc_grid.set(qn("w:type"), "default")
+    sectPr.append(doc_grid)
+
     normal = doc.styles["Normal"]
     normal.font.name = FONT_EN
     normal.font.size = Pt(9.2)
@@ -483,6 +515,12 @@ def build_docx(spec: dict, out_docx: Path):
     rFonts.set(qn("w:cs"), FONT_EN)
     normal.paragraph_format.space_before = Pt(0)
     normal.paragraph_format.space_after = Pt(0)
+    norm_pPr = normal._element.get_or_add_pPr()
+    norm_snap = norm_pPr.find(qn("w:snapToGrid"))
+    if norm_snap is None:
+        norm_snap = OxmlElement("w:snapToGrid")
+        norm_pPr.append(norm_snap)
+    norm_snap.set(qn("w:val"), "0")
 
     pages = split_student_pages(spec["items"], spec["page1_count"])
     for p_i, (s_idx, e_idx) in enumerate(pages):
