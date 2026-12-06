@@ -53,6 +53,7 @@ pep-english-skills/
 ### 1. 仅在某个工作区启用（推荐）
 - **DeepSeek Harness**：复制到 `<你的工作区>/.dsh/skills/`
 - **通用 Agent Skills 目录**：复制到 `<你的工作区>/.agents/skills/`
+- 最推荐：直接把本仓库地址丢给agent助手让它自己装
 
 ```bash
 git clone https://github.com/Zdao66/pep-english-skills.git
