@@ -52,10 +52,17 @@ def verify(docx_path: Path, spec_path: Path):
 
     for t_idx, (s_idx, e_idx) in enumerate(student_pages):
         tbl = doc.tables[t_idx]
+        tbl_borders = {
+            el.tag.split("}")[-1]: el.get(qn("w:val"))
+            for el in tbl._tbl.tblPr.find(qn("w:tblBorders"))
+        }
+        for edge in ("top", "left", "bottom", "right"):
+            assert tbl_borders.get(edge) == "single", f"Page {t_idx+1} 表格外框 {edge} 必须为 single"
         entries = gen.expand_table_entries(spec["items"], s_idx, e_idx)
         assert len(tbl.rows) == len(entries)
         total_rows = len(entries)
         for r_i, (row, ent) in enumerate(zip(tbl.rows, entries)):
+            assert row._tr.trPr.find(qn("w:cantSplit")) is not None, f"Page {t_idx+1} Row {r_i} 缺少 w:cantSplit"
             trH = row._tr.trPr.find(qn("w:trHeight"))
             assert trH is not None and trH.get(qn("w:val")) == "620", "每行必须统一为 31pt (620 dxa)"
             w_left = row.cells[2].text.strip()
@@ -84,6 +91,11 @@ def verify(docx_path: Path, spec_path: Path):
             if ent["has_db"]:
                 u_r = visual_units(f"{ent['dpos']} {ent['dzh']}")
                 assert u_r <= 13.5, f"右栏释义过长可能折行 ({u_r:.1f}): {ent['dpos']} {ent['dzh']}"
+
+    for a_idx in range(len(student_pages), expected_tables):
+        atbl = doc.tables[a_idx]
+        for r_i, row in enumerate(atbl.rows):
+            assert row._tr.trPr.find(qn("w:cantSplit")) is not None, f"Answer table {a_idx+1} Row {r_i} 缺少 w:cantSplit"
 
     print(
         f"VERIFIED_OK: {docx_path.name} "

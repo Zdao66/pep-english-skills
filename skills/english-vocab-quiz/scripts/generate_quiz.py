@@ -237,6 +237,33 @@ def set_row_height(row, pt_val: float, rule="atLeast"):
     trPr.append(trHeight)
 
 
+def set_row_cant_split(row):
+    trPr = row._tr.get_or_add_trPr()
+    if trPr.find(qn("w:cantSplit")) is None:
+        trPr.append(OxmlElement("w:cantSplit"))
+
+
+def add_page_break_para(doc):
+    p = doc.add_paragraph()
+    pf = p.paragraph_format
+    pf.space_before = Pt(0)
+    pf.space_after = Pt(0)
+    pf.line_spacing = Pt(1)
+    pf.page_break_before = True
+    pPr = p._p.get_or_add_pPr()
+    rPr = pPr.find(qn("w:rPr"))
+    if rPr is None:
+        rPr = OxmlElement("w:rPr")
+        pPr.append(rPr)
+    for tag in ("w:sz", "w:szCs"):
+        el = rPr.find(qn(tag))
+        if el is None:
+            el = OxmlElement(tag)
+            rPr.append(el)
+        el.set(qn("w:val"), "2")
+    return p
+
+
 def configure_fixed_table(doc, rows: int, col_widths_cm: list[float]):
     tbl = doc.add_table(rows=rows, cols=len(col_widths_cm))
     tbl.alignment = WD_TABLE_ALIGNMENT.CENTER
@@ -279,7 +306,7 @@ def configure_fixed_table(doc, rows: int, col_widths_cm: list[float]):
 
 
 def populate_boxed_table(doc, items: list, start_idx: int, end_idx: int):
-    col_w = [0.85, 4.05, 4.00, 0.70, 4.60, 4.00]
+    col_w = [0.85, 4.25, 3.85, 0.65, 4.65, 3.85]
     entries = expand_table_entries(items, start_idx, end_idx)
     total_rows = len(entries)
     tbl = configure_fixed_table(doc, total_rows, col_w)
@@ -287,9 +314,21 @@ def populate_boxed_table(doc, items: list, start_idx: int, end_idx: int):
     outer_solid = ("single", 6, HEX_OUTER)
     inner_dash = ("dashed", 4, HEX_INNER_DASH)
 
+    tblPr = tbl._tbl.tblPr
+    tblBorders = tblPr.find(qn("w:tblBorders"))
+    if tblBorders is not None:
+        tblPr.remove(tblBorders)
+    tblBorders = OxmlElement("w:tblBorders")
+    for edge in ("top", "left", "bottom", "right"):
+        tblBorders.append(parse_xml(f'<w:{edge} {nsdecls("w")} w:val="single" w:sz="6" w:space="0" w:color="{HEX_OUTER}"/>'))
+    for edge in ("insideH", "insideV"):
+        tblBorders.append(parse_xml(f'<w:{edge} {nsdecls("w")} w:val="none" w:sz="0" w:space="0" w:color="auto"/>'))
+    tblPr.append(tblBorders)
+
     for r_i, ent in enumerate(entries):
         row = tbl.rows[r_i]
         set_row_height(row, 31.0, "atLeast")
+        set_row_cant_split(row)
 
         top_b = outer_solid if r_i == 0 else (inner_dash if ent["top_edge"] else None)
         bot_b = outer_solid if r_i == total_rows - 1 else (inner_dash if ent["bottom_edge"] else None)
@@ -350,8 +389,7 @@ def build_answer_pages(doc, spec: dict):
     ans_pages = split_answer_pages(len(items))
 
     for ap_i, (s_idx, e_idx) in enumerate(ans_pages):
-        pb = add_para(doc, "", size=1, before=0, after=0, line=1.0)
-        pb.paragraph_format.page_break_before = True
+        add_page_break_para(doc)
 
         if ap_i == 0:
             add_para(doc, spec["answer_title"], size=14.0, bold=True, color=BLACK,
@@ -359,43 +397,58 @@ def build_answer_pages(doc, spec: dict):
 
         chunk_n = e_idx - s_idx
         rows_cnt = (chunk_n + 1) // 2
-        ans_w = [0.75, 3.20, 4.90, 0.50, 0.75, 3.20, 4.90]
+        ans_w = [0.75, 3.45, 4.60, 0.50, 0.75, 3.45, 4.60]
         ans_tbl = configure_fixed_table(doc, rows_cnt, ans_w)
 
         for r in range(rows_cnt):
             row = ans_tbl.rows[r]
-            set_row_height(row, 28.0, "atLeast")
+            set_row_height(row, 26.5, "atLeast")
+            set_row_cant_split(row)
             for col_idx, base in enumerate((0, 4)):
                 idx = s_idx + col_idx * rows_cnt + r
                 cn_c, ce_c, cd_c = row.cells[base], row.cells[base + 1], row.cells[base + 2]
-                for c in (cn_c, ce_c, cd_c):
-                    set_cell_margins(c, top=14, bottom=14, left=28, right=22)
-                    set_cell_borders(c)
                 if idx >= e_idx:
+                    for c in (cn_c, ce_c, cd_c):
+                        set_cell_margins(c, top=12, bottom=12, left=28, right=22)
+                        set_cell_borders(c)
                     continue
 
                 it = items[idx]
                 ans = it.get("ans", it["en"])
                 derivs = it.get("derivs", [])
 
+                set_cell_margins(cn_c, top=12, bottom=12, left=28, right=22)
+                set_cell_borders(cn_c)
                 pn = cn_c.paragraphs[0]
                 pn.alignment = WD_ALIGN_PARAGRAPH.RIGHT
                 pn.paragraph_format.space_after = Pt(0)
-                add_run(pn, f"{idx + 1}.", size=9.2, bold=True, color=BLACK)
+                add_run(pn, f"{idx + 1}.", size=9.0, bold=True, color=BLACK)
 
-                pe = ce_c.paragraphs[0]
-                pe.paragraph_format.space_after = Pt(0)
-                add_run(pe, ans, size=9.4, bold=True, color=BLACK)
+                if not derivs:
+                    ce_c.merge(cd_c)
+                    set_cell_width(ce_c, 3.45 + 4.60)
+                    set_cell_margins(ce_c, top=12, bottom=12, left=28, right=22)
+                    set_cell_borders(ce_c)
+                    pe = ce_c.paragraphs[0]
+                    pe.paragraph_format.space_after = Pt(0)
+                    add_run(pe, ans, size=9.0, bold=True, color=BLACK)
+                else:
+                    for c in (ce_c, cd_c):
+                        set_cell_margins(c, top=12, bottom=12, left=28, right=22)
+                        set_cell_borders(c)
+                    pe = ce_c.paragraphs[0]
+                    pe.paragraph_format.space_after = Pt(0)
+                    add_run(pe, ans, size=9.0, bold=True, color=BLACK)
 
-                pd = cd_c.paragraphs[0]
-                pd.paragraph_format.space_after = Pt(0)
-                pd.paragraph_format.line_spacing = 1.15
-                for di, d in enumerate(derivs):
-                    dpos, _, dans = d[0], d[1], d[2]
-                    if di > 0:
-                        add_run(pd, "； ", size=8.6, color=DARK_GRAY)
-                    add_run(pd, dans, size=9.1, bold=True, color=BLACK)
-                    add_run(pd, f" ({dpos})", size=8.2, italic=True, color=DARK_GRAY)
+                    pd = cd_c.paragraphs[0]
+                    pd.paragraph_format.space_after = Pt(0)
+                    pd.paragraph_format.line_spacing = 1.15
+                    for di, d in enumerate(derivs):
+                        dpos, _, dans = d[0], d[1], d[2]
+                        if di > 0:
+                            add_run(pd, "； ", size=8.4, color=DARK_GRAY)
+                        add_run(pd, dans, size=8.8, bold=True, color=BLACK)
+                        add_run(pd, f" ({dpos})", size=8.0, italic=True, color=DARK_GRAY)
 
             cg = row.cells[3]
             set_cell_margins(cg, top=0, bottom=0, left=0, right=0)
@@ -437,8 +490,7 @@ def build_docx(spec: dict, out_docx: Path):
             add_para(doc, spec["title"], size=15.0, bold=True, color=BLACK,
                      align=WD_ALIGN_PARAGRAPH.CENTER, before=0, after=10, line=1.15, cn_font=FONT_CN_HEAD)
         else:
-            pb = add_para(doc, "", size=1, before=0, after=0, line=1.0)
-            pb.paragraph_format.page_break_before = True
+            add_page_break_para(doc)
         populate_boxed_table(doc, spec["items"], s_idx, e_idx)
 
     build_answer_pages(doc, spec)
@@ -494,13 +546,19 @@ def render_html_ans_rows(items: list, s_idx: int, e_idx: int) -> str:
                 it = items[idx]
                 ans = it.get("ans", it["en"])
                 derivs = it.get("derivs", [])
-                parts = [f'<strong>{esc(d[2])}</strong> <span class="ans-pos">({esc(d[0])})</span>' for d in derivs]
-                d_html = "； ".join(parts)
-                tds.append(
-                    f'<td class="ans-num">{idx + 1}.</td>'
-                    f'<td class="ans-en">{esc(ans)}</td>'
-                    f'<td class="ans-deriv">{d_html}</td>'
-                )
+                if not derivs:
+                    tds.append(
+                        f'<td class="ans-num">{idx + 1}.</td>'
+                        f'<td class="ans-en" colspan="2">{esc(ans)}</td>'
+                    )
+                else:
+                    parts = [f'<strong>{esc(d[2])}</strong> <span class="ans-pos">({esc(d[0])})</span>' for d in derivs]
+                    d_html = "； ".join(parts)
+                    tds.append(
+                        f'<td class="ans-num">{idx + 1}.</td>'
+                        f'<td class="ans-en">{esc(ans)}</td>'
+                        f'<td class="ans-deriv">{d_html}</td>'
+                    )
             else:
                 tds.append('<td class="ans-num"></td><td class="ans-en"></td><td class="ans-deriv"></td>')
             if col_idx == 0:
@@ -560,7 +618,7 @@ def build_html(spec: dict) -> str:
   .page {{
     width: 182mm;
     height: 270mm;
-    overflow: hidden;
+    overflow: visible;
   }}
   .page-break {{
     page-break-before: always;
@@ -578,7 +636,9 @@ def build_html(spec: dict) -> str:
   }}
 
   table.u-table {{
-    width: 182mm;
+    width: 181.0mm;
+    margin: 0 auto;
+    border: 0.9px solid #222222;
     border-collapse: collapse;
     table-layout: fixed;
   }}
@@ -623,22 +683,22 @@ def build_html(spec: dict) -> str:
     color: #000000;
   }}
   .c-word {{
-    width: 40.5mm;
+    width: 42.5mm;
     font-size: 9.2pt;
   }}
   .c-line {{
-    width: 40.0mm;
+    width: 38.5mm;
     text-align: center;
   }}
   .c-rline {{
     padding-right: 1.8mm !important;
   }}
   .c-gap {{
-    width: 7.0mm;
+    width: 6.5mm;
     padding: 0 !important;
   }}
   .c-dpro {{
-    width: 46.0mm;
+    width: 46.5mm;
     font-size: 9.2pt;
   }}
 
@@ -652,7 +712,7 @@ def build_html(spec: dict) -> str:
   .zh {{ color: #000000; }}
 
   .blank-line {{
-    width: 36.5mm;
+    width: 35.0mm;
     height: 0;
     margin: 0 auto;
     border-bottom: 0.85px solid #000000;
@@ -667,17 +727,18 @@ def build_html(spec: dict) -> str:
     color: #000000;
   }}
   table.ans {{
-    width: 182mm;
+    width: 181.0mm;
+    margin: 0 auto;
     border-collapse: collapse;
     table-layout: fixed;
   }}
   table.ans tr {{
-    height: 9.8mm;
+    height: 9.4mm;
   }}
   table.ans td {{
     padding: 0.6mm 0.8mm;
     vertical-align: middle;
-    font-size: 9.1pt;
+    font-size: 8.9pt;
   }}
   .ans-num {{
     width: 7.5mm;
@@ -688,22 +749,22 @@ def build_html(spec: dict) -> str:
     color: #000000;
   }}
   .ans-en {{
-    width: 32.0mm;
+    width: 34.5mm;
     font-family: "Times New Roman", serif;
     font-weight: 700;
     color: #000000;
-    font-size: 9.4pt;
+    font-size: 9.0pt;
   }}
   .ans-deriv {{
-    width: 49.0mm;
+    width: 46.0mm;
     font-family: "Times New Roman", serif;
     color: #000000;
-    font-size: 9.1pt;
+    font-size: 8.8pt;
   }}
   .ans-pos {{
     color: #333333;
     font-style: italic;
-    font-size: 8.2pt;
+    font-size: 8.0pt;
   }}
   .col-gap {{
     width: 5.0mm;
