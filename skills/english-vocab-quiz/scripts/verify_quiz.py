@@ -49,8 +49,8 @@ def verify(docx_path: Path, spec_path: Path):
         c.text for t in doc.tables for r in t.rows for c in r.cells
     ]
     joined = "\n".join(all_text)
-    for banned in ("→", "—"):
-        assert banned not in joined, f"发现禁止字符：{banned}"
+    for banned in ("→", "—", "[黑体]", "[非黑体]", "[白体]"):
+        assert banned not in joined, f"发现禁止字符或内部标签：{banned}"
 
     for t_idx, (s_idx, e_idx) in enumerate(student_pages):
         tbl = doc.tables[t_idx]

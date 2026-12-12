@@ -83,6 +83,11 @@ def main():
     if leaked:
         errors.append(f"Raw placeholder braces leaked into student DOCX: {leaked[:5]}")
 
+    all_doc_text = "\n".join(paras) + "\n" + student_tables_text
+    for banned_tag in ("[黑体]", "[非黑体]", "[白体]"):
+        if banned_tag in all_doc_text:
+            errors.append(f"Internal vocab tag leaked into DOCX: {banned_tag}")
+
     answer_paras_text = "\n".join(paras[ans_idx:])
 
     expected_nums, writings = extract_expected_numbers(spec)
