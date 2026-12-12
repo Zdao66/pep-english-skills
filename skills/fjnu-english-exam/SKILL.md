@@ -64,7 +64,7 @@ user-invocable: true
    python3 "{vocab_skill_root}/scripts/query_vocab.py" --multi "选必一:U4,U5" "选必二:U1,U2"
    ```
 2. 阅读题型配分、跨册均衡命题规范与完整 JSON Schema：[fjnu_paper_blueprint.md](./references/fjnu_paper_blueprint.md)。
-3. 将精校后的全卷题干、答案、解析与范文写入宿主 scratch 目录或 `/tmp/fjnu-english-exam/<stem>.json`（绝不把 `.json`/`.html`/`.py` 临时文件写入用户工作区）。严禁照搬机翻词典释义，跨册出卷须兼顾各册各单元高频词、短语与语法点均衡分布。
+3. 将精校后的全卷题干、答案、解析与范文写入宿主 scratch 目录或 `/tmp/fjnu-english-exam/<stem>.json`（绝不把 `.json`/`.html`/`.py` 临时文件写入用户工作区）。严禁照搬机翻词典释义，跨册出卷须兼顾各册各单元高频词、短语与语法点均衡分布。词库查询结果已标注 `[黑体]` / `[非黑体]`：**单句拼写、词性转换与完成句子优先考查 `[黑体]` 课标核心词**，`[非黑体]` 词可留作阅读理解或语篇语境词。
 
 ### Step 3：生成 Word（`.docx`）与打印 PDF（`.pdf`）
 运行 [generate_exam.py](./scripts/generate_exam.py)：

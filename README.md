@@ -4,13 +4,13 @@
 
 > The Affiliated High School of Fujian Normal University (FJNU) has officially entered the Great AI Era—teachers use AI to grade papers, assign homework, make slides, and run AI learning analytics on AI-compiled data… Honestly, there's nothing wrong with that. So I had AI reverse-engineer FJNU's English exam patterns and built this skill so an AI agent can generate practice papers in the school's exact style. As everyone knows, FJNU loves testing basic drills, subjective questions, and rote dictation that are basically deadweight for the actual Gaokao—and those questions drove me crazy. So I built this skill to make reviewing easier.
 
-Agent Skills for **DeepSeek Harness** and any AI agent compatible with the `SKILL.md` specification. Built for Chinese senior high school English teachers and learners, bundling the full **PEP (2019) Senior High English vocabulary corpus across 7 books and 36 units (Compulsory 1–3 & Selective Compulsory 1–4, 2,622 entries)**.
+Agent Skills for **DeepSeek Harness** and any AI agent compatible with the `SKILL.md` specification. Built for Chinese senior high school English teachers and learners, bundling the full **PEP (2019) Senior High English vocabulary corpus across 7 books and 36 units (Compulsory 1–3 & Selective Compulsory 1–4, 2,622 entries, with official PDF-verified bold vs. non-bold curriculum tags: 1,783 bold core entries)**.
 
 ## Included Skills
 
 | Skill | Typical Prompts | Key Capabilities |
 |---|---|---|
-| [`english-vocab-quiz`](./skills/english-vocab-quiz/SKILL.md) | `出一份默写` / `出选必二 U2 单词默写` | Two-step interactive book/unit picker; merges word families into headword + derivative clues without leaking roots; auto-pagination; print-ready B&W Word (`.docx`) + identical-layout PDF (`.pdf`) + two-column answer key |
+| [`english-vocab-quiz`](./skills/english-vocab-quiz/SKILL.md) | `出一份默写` / `出选必二 U2 单词默写` | Two-step interactive book/unit picker; defaults to bold curriculum core words (`--bold-only`, excluding non-bold recognition words unless requested); merges word families into headword + derivative clues without leaking roots; auto-pagination; print-ready B&W Word (`.docx`) + identical-layout PDF (`.pdf`) + two-column answer key |
 | [`fjnu-english-exam`](./skills/fjnu-english-exam/SKILL.md) | `出一份卷子` / `仿附中出卷` | FJNU-style (Fujian Normal University Affiliated High School) unit/midterm/final exam generator; single-popup cross-book unit/section/volume/difficulty wizard; covers Paper I (Reading, 7-choose-5, Cloze) and Paper II (Single-sentence spelling & grammar, Phrase bank, Sentence completion, Textbook recitation, Grammar cloze, Practical writing & Continuation writing); includes quick-check answer table, per-item explanations, and model essays |
 
 ## Repository Structure

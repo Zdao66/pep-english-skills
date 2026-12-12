@@ -13,541 +13,630 @@
           "en": "heritage",
           "zh": "n. 遗产 (指国家或社会长期形成的历史、传统和特色)",
           "phonetic": "/ˈherɪtɪdʒ/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "creatively",
           "zh": "adv. 创造性地；有创造力地",
           "phonetic": "/kriːˈeɪtɪvli/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "creative",
           "zh": "adj. 创造性的；有创造力的；有创意的",
           "phonetic": "/kriːˈeɪtɪv/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "temple",
           "zh": "n. 庙；寺",
           "phonetic": "/ˈtempl/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "relic",
           "zh": "n. 遗物；遗迹",
           "phonetic": "/ˈrelɪk/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "mount",
           "zh": "n. 山峰 vt. 爬上；骑上 vi. 爬；登上",
           "phonetic": "/maʊnt/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "former",
           "zh": "adj. 以前的；(两者中)前者的",
           "phonetic": "/ˈfɔːmə(r)/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "clue",
           "zh": "n. 线索；提示",
           "phonetic": "/kluː/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "preserve",
           "zh": "vt. 保存；保护；维持 n. 保护区",
           "phonetic": "/prɪˈzɜːv/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "promote",
           "zh": "vt. 促进；提升；推销；晋级",
           "phonetic": "/prəˈməʊt/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "cypress",
           "zh": "n. 柏树",
           "phonetic": "/ˈsaɪprəs/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "app",
           "zh": "n. 应用程序；应用软件 (application 的缩略形式)",
           "phonetic": "/æp/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "application",
           "zh": "n. 申请 (表)；用途； 运用；应用 (程序)",
           "phonetic": "/ˌæplɪˈkeɪʃn/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "balance",
           "zh": "n. 平衡；均匀 vt. 使平衡",
           "phonetic": "/ˈbæləns/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "dam",
           "zh": "n. 水坝；拦河坝",
           "phonetic": "/dæm/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "proposal",
           "zh": "n. 提议；建议",
           "phonetic": "/prəˈpəʊzl/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "protest",
           "zh": "n. 抗议；vi. & vt. (公开) 反对；抗议",
           "phonetic": "/ˈprəʊtest/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "likely",
           "zh": "adj. 可能的 adv. 可能地",
           "phonetic": "/ˈlaɪkli/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "committee",
           "zh": "n. 委员会",
           "phonetic": "/kəˈmɪti/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "establish",
           "zh": "vt. 建立；创立",
           "phonetic": "/ɪˈstæblɪʃ/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "limit",
           "zh": "n. 限度；限制 vt. 限制；限定",
           "phonetic": "/ˈlɪmɪt/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "prevent",
           "zh": "vt. 阻止；阻碍；阻挠",
           "phonetic": "/prɪˈvent/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "loss",
           "zh": "n. 丧失；损失",
           "phonetic": "/lɒs/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "contribution",
           "zh": "n. 捐款；贡献；捐赠",
           "phonetic": "/ˌkɒntrɪˈbjuːʃn/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "contribute",
           "zh": "vi. & vt. 捐献；捐助",
           "phonetic": "/kənˈtrɪbjuːt/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "department",
           "zh": "n. 部；司；科",
           "phonetic": "/dɪˈpɑːtmənt/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "fund",
           "zh": "n. 基金；专款",
           "phonetic": "/fʌnd/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "within",
           "zh": "adv. 在(某段时间、距离或范围)之内",
           "phonetic": "/wɪˈðɪn/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "investigate",
           "zh": "vi. & vt. 调查；研究",
           "phonetic": "/ɪnˈvestɪgeɪt/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "issue",
           "zh": "n. 重要议题；争论的问题 vt.宣布；公布",
           "phonetic": "/ˈɪʃuː; BrE also ˈɪsjuː/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "conduct",
           "zh": "n. 行为；举止；管理方法；vt. 组织；安排；带领",
           "phonetic": "/ˈkɒndʌkt/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "document",
           "zh": "n. 文件；公文；(计算机) 文档 vt. 记录；记载 (详情)",
           "phonetic": "/ˈdɒkjumənt/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "donate",
           "zh": "vt. (尤指向慈善机构) 捐赠；赠送；献 (血)",
           "phonetic": "/dəʊˈneɪt/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "disappear",
           "zh": "vi. 消失；灭绝；消亡",
           "phonetic": "/ˌdɪsəˈpɪə(r)/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "attempt",
           "zh": "n. & vt. 企图；试图；尝试",
           "phonetic": "/əˈtempt/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "worthwhile",
           "zh": "adj. 值得做的；值得花时间的",
           "phonetic": "/ˌwɜː(r)θˈwaɪl/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "download",
           "zh": "vt. 下载 n. 下载；已下载的数据资料",
           "phonetic": "/ˌdaʊnˈləʊd/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "republic",
           "zh": "n. 共和国",
           "phonetic": "/rɪˈpʌblɪk/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "professional",
           "zh": "adj. 专业的；职业的 n.专业人员；职业选手",
           "phonetic": "/prəˈfeʃənl/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "archaeologist",
           "zh": "n. 考古学家",
           "phonetic": "/ˌɑːkiˈɒlədʒɪst/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "entrance",
           "zh": "n. 入口；进入",
           "phonetic": "/ˈentrəns/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "pyramid",
           "zh": "n. (古埃及的)金字塔；棱锥体",
           "phonetic": "/ˈpɪrəmɪd/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "process",
           "zh": "n. 过程；进程；步骤 vt.处理；加工",
           "phonetic": "/ˈprəʊses/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "overseas",
           "zh": "adj. 海外的 adv. 在海外",
           "phonetic": "/ˌəʊvə(r)ˈsiːz/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "exit",
           "zh": "n. 出口；通道 vi. & vt. 出去；离去",
           "phonetic": "/ˈeksɪt/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "sheet",
           "zh": "n. 一张(纸)；床单；被单",
           "phonetic": "/ʃiːt/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "parade",
           "zh": "n. 游行；检阅 vi. 游行庆祝；游行示威",
           "phonetic": "/pəˈreɪd/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "mirror",
           "zh": "n. 镜子",
           "phonetic": "/ˈmɪrə/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "roof",
           "zh": "n. 顶部；屋顶",
           "phonetic": "/ruːf/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "chiwen",
           "zh": "n. 鸱吻",
           "phonetic": "/ˈtʃəwən/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "dragon",
           "zh": "n. 龙",
           "phonetic": "/ˈdrægən/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "forgive",
           "zh": "vt. & vi. (forgave, forgiven)原谅；宽恕 vt. 对不起；请原谅",
           "phonetic": "/fəˈgɪv/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "digital",
           "zh": "adj. 数码的；数字显示的",
           "phonetic": "/ˈdɪdʒɪtl/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "image",
           "zh": "n. 形象；印象",
           "phonetic": "/ˈɪmɪdʒ/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "cave",
           "zh": "n. 山洞；洞穴",
           "phonetic": "/keɪv/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "throughout",
           "zh": "prep. 各处；遍及；自始至终",
           "phonetic": "/θruːˈaut/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "quality",
           "zh": "n. 质量；品质；素质；特征 adj.优质的；高质量的",
           "phonetic": "/ˈkwɒləti/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "tradition",
           "zh": "n. 传统；传统的信仰或风俗",
           "phonetic": "/trəˈdɪʃn/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "further",
           "zh": "adv. (far 的比较级)更远；进一步",
           "phonetic": "/ˈfɜːðə(r)/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "historic",
           "zh": "adj. 历史上著名(或重要)的；有史时期的",
           "phonetic": "/hɪˈstɒrɪk/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "opinion",
           "zh": "n. 意见；想法；看法",
           "phonetic": "/əˈpɪnjən/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "quote",
           "zh": "vt. 引用",
           "phonetic": "/kwəʊt/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "paraphrase",
           "zh": "n.,vi. & vt. (用更容易理解的文字) 解释",
           "phonetic": "/ˈpærəfreɪz/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "comparison",
           "zh": "n. 比较；相比",
           "phonetic": "/kəmˈpærɪsn/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "contrast",
           "zh": "n. 对比；对照；vt. 对比；对照",
           "phonetic": "/ˈkɒntrɑːst/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "identify",
           "zh": "vt. 确认；认出；找到",
           "phonetic": "/aɪˈdentɪfaɪ/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "forever",
           "zh": "adv. 永远 ; 长久地",
           "phonetic": "/fərˈevə(r)/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "Aswan Dam",
           "zh": "阿斯旺大坝",
           "phonetic": "/ˈɑːswɒn/",
           "kind": "word",
-          "proper": true
+          "proper": true,
+          "bold": false
         },
         {
           "en": "Egypt",
           "zh": "埃及(国家名)",
           "phonetic": "/ˈiːdʒɪpt/",
           "kind": "word",
-          "proper": true
+          "proper": true,
+          "bold": false
         },
         {
           "en": "Egyptian",
           "zh": "adj. 埃及的",
           "phonetic": "/iˈdʒɪpʃn/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "UNESCO",
           "zh": "abbr. (United Nations Educational, Scientific and Cultural Organization) 联合国教科文组织",
           "phonetic": "/juːˈneskəʊ/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "Cairo",
           "zh": "开罗 (埃及首都)",
           "phonetic": "/ˈkaɪərəʊ/",
           "kind": "word",
-          "proper": true
+          "proper": true,
+          "bold": false
         },
         {
           "en": "Tanzania",
           "zh": "坦桑尼亚 (国家名)",
           "phonetic": "/ˌtænzəˈniːə/",
           "kind": "word",
-          "proper": true
+          "proper": true,
+          "bold": false
         },
         {
           "en": "Moscow",
           "zh": "莫斯科 (俄罗斯首都)",
           "phonetic": "/ˈmɒskəʊ/",
           "kind": "word",
-          "proper": true
+          "proper": true,
+          "bold": false
         },
         {
           "en": "take part in",
           "zh": "参与 (某事)；参加 (某活动)",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": true
         },
         {
           "en": "give way to",
           "zh": "让步；屈服",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": true
         },
         {
           "en": "keep balance",
           "zh": "保持平衡",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": true
         },
         {
           "en": "lead to",
           "zh": "导致",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": true
         },
         {
           "en": "make a proposal",
           "zh": "提出建议",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": true
         },
         {
           "en": "turn to",
           "zh": "向……求助",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": true
         },
         {
           "en": "prevent ... from ...",
           "zh": "阻止；不准",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": true
         },
         {
           "en": "donate ... to ...",
           "zh": "向……捐赠……",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": true
         },
         {
           "en": "make sure",
           "zh": "确保；设法保证",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": true
         },
         {
           "en": "all over the world",
           "zh": "在世界各地",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": true
         },
         {
           "en": "the Nile",
           "zh": "尼罗河",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": false
         },
         {
           "en": "the Kremlin",
           "zh": "克里姆林 (宫)",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": false
         },
         {
           "en": "Saint Basil's Cathedral",
           "zh": "圣瓦西里大教堂",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": false
         },
         {
           "en": "the Forbidden City",
           "zh": "紫禁城",
           "phonetic": "",
           "kind": "phrase",
-          "proper": true
+          "proper": true,
+          "bold": false
         },
         {
           "en": "Los Angeles",
           "zh": "洛杉矶 (美国城市)",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": false
         }
       ],
       "grammar": [
@@ -562,512 +651,597 @@
           "en": "poster",
           "zh": "n. 海报",
           "phonetic": "/ˈpəʊstə(r)/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "illegal",
           "zh": "adj. 不合法的；非法的",
           "phonetic": "/ɪˈliːgl/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "illegally",
           "zh": "adv. 不合法地；非法地",
           "phonetic": "/ɪˈliːgəli/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "hunt",
           "zh": "vt. & vi. 打猎；搜寻；追捕",
           "phonetic": "/hʌnt/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "hunter",
           "zh": "n. 猎人",
           "phonetic": "/ˈhʌntə/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "immediately",
           "zh": "adv. 立刻",
           "phonetic": "/ɪˈmiːdiətli/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "species",
           "zh": "n. 物种",
           "phonetic": "/ˈspiːʃiːz/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "shark",
           "zh": "n. 鲨鱼",
           "phonetic": "/ʃɑːk/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "fin",
           "zh": "n. (鱼的)鳍",
           "phonetic": "/fɪn/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "alarming",
           "zh": "adj. 惊人的；使人惊恐的",
           "phonetic": "/əˈlɑːmɪŋ/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "alarm",
           "zh": "vt. 使惊恐；使害怕；使担心 n.恐慌；警报；警报器",
           "phonetic": "/əˈlɑːm/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "rate",
           "zh": "n. 速度；(比)率 vt. 划分等级",
           "phonetic": "/reɪt/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "rating",
           "zh": "n. 等级；级别",
           "phonetic": "/ˈreɪtɪŋ/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "extinct",
           "zh": "adj. 已灭绝的",
           "phonetic": "/ɪkˈstɪŋkt/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "extinction",
           "zh": "n. 灭绝",
           "phonetic": "/ɪkˈstɪŋkʃn/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "mass",
           "zh": "adj. 大量的；广泛的 n. 大量；堆；群",
           "phonetic": "/mæs/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "habitat",
           "zh": "n. (动植物的)生活环境；栖息地",
           "phonetic": "/ˈhæbɪtæt/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "aware",
           "zh": "adj. 知道；发觉；有……意识的",
           "phonetic": "/əˈweə(r)/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "endanger",
           "zh": "vt. 使遭受危险；危害",
           "phonetic": "/ɪnˈdeɪndʒə(r)/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "average",
           "zh": "n. 平均数；平均水平 adj.平均的；正常的；普通的",
           "phonetic": "/ˈævərɪdʒ/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "prince",
           "zh": "n. 王子；王孙；亲王",
           "phonetic": "/prɪns/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "concern",
           "zh": "vt. 涉及；让……担忧",
           "phonetic": "/kənˈsɜːn/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "concerned",
           "zh": "adj. 担心的；关切的",
           "phonetic": "/kənˈsɜːnd/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "living",
           "zh": "adj. 居住的；活的；在用的 n. 生活；生计",
           "phonetic": "/ˈlɪvɪŋ/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "adapt",
           "zh": "vi. 适应 vt.使适应；使适合",
           "phonetic": "/əˈdæpt/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "measure",
           "zh": "n. 措施；方法 vt.测量；度量；估量",
           "phonetic": "/ˈmeʒə(r)/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "authority",
           "zh": "n. 官方；当权；权威",
           "phonetic": "/ɔːˈθɒrəti/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "pressure",
           "zh": "n. 压力；要求",
           "phonetic": "/ˈpreʃə(r)/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "whale",
           "zh": "n. 鲸",
           "phonetic": "/weɪl/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "antelope",
           "zh": "n. 羚；羚类动物",
           "phonetic": "/ˈæntɪləʊp/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "reserve",
           "zh": "n. (动植物)保护区；储藏(量) vt.预订；预留；保留",
           "phonetic": "/rɪˈzɜːv/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "plain",
           "zh": "n. 平原 adj. 简单明了的；直率的；平凡的",
           "phonetic": "/pleɪn/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "herd",
           "zh": "n. 牧群；兽群",
           "phonetic": "/hɜːd/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "observe",
           "zh": "vt. 观察(到)；注视；遵守",
           "phonetic": "/əbˈzɜːv/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "beauty",
           "zh": "n. 美；美人；美好的东西",
           "phonetic": "/ˈbjuːti/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "remind",
           "zh": "vt. 提醒；使想起",
           "phonetic": "/rɪˈmaɪnd/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "fur",
           "zh": "n. 毛(皮)；毛皮衣服",
           "phonetic": "/fɜː/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "sacred",
           "zh": "adj. 神圣的；受尊敬的",
           "phonetic": "/ˈseɪkrɪd/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "shoot",
           "zh": "vt. & vi. (shot, shot)射杀；射伤；发射",
           "phonetic": "/ʃuːt/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "profit",
           "zh": "n. 利润；利益",
           "phonetic": "/ˈprɒfɪt/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "attack",
           "zh": "n., vi. &vt. 攻击；抨击",
           "phonetic": "/əˈtæk/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "effective",
           "zh": "adj. 有效的；生效的",
           "phonetic": "/ɪˈfektɪv/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "recover",
           "zh": "vi. 恢复；康复 vt.找回；寻回",
           "phonetic": "/rɪˈkʌvə(r)/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "remove",
           "zh": "vt. 去除；移开；脱去",
           "phonetic": "/rɪˈmuːv/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "intend",
           "zh": "vi. &vt. 打算；计划；想要",
           "phonetic": "/ɪnˈtend/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "threat",
           "zh": "n. 威胁",
           "phonetic": "/θret/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "threaten",
           "zh": "vt. 威胁；危及",
           "phonetic": "/ˈθretn/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "exist",
           "zh": "vi. 存在；生存",
           "phonetic": "/ɪgˈzɪst/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "harmony",
           "zh": "n. 和谐；融洽",
           "phonetic": "/ˈhɑːməni/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "goods",
           "zh": "n. 商品；货物",
           "phonetic": "/gʊdz/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "creature",
           "zh": "n. 生物；动物",
           "phonetic": "/ˈkriːtʃə(r)/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "deer",
           "zh": "n. 鹿",
           "phonetic": "/dɪə(r)/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "kangaroo",
           "zh": "n. 袋鼠",
           "phonetic": "/ˌkæŋgəˈruː/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "reduce",
           "zh": "vt. 减少",
           "phonetic": "/rɪˈdjuːs/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "due",
           "zh": "adj. 由于；因为",
           "phonetic": "/djuː/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "insect",
           "zh": "n. 昆虫",
           "phonetic": "/ˈɪnsekt/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "net",
           "zh": "n. ＝ Internet；网 adj. 净得的；纯的",
           "phonetic": "/net/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "neighbourhood",
           "zh": "n. 临近的地方；街区",
           "phonetic": "/ˈneɪbəhʊd/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "binoculars",
           "zh": "n. 双筒望远镜",
           "phonetic": "/bɪˈnɒkjələz/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "dolphin",
           "zh": "n. 海豚",
           "phonetic": "/ˈdɒlfɪn/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "koala",
           "zh": "n. 树袋熊；考拉",
           "phonetic": "/kəʊˈɑːlə/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "stir",
           "zh": "vt. 激发；搅动",
           "phonetic": "/stɜː(r)/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "emotion",
           "zh": "n. 感情；情感；情绪",
           "phonetic": "/ɪˈməʊʃn/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "skin",
           "zh": "n. 皮；皮肤",
           "phonetic": "/skɪn/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "unusual",
           "zh": "adj. 特别的；不寻常的",
           "phonetic": "/ʌnˈjuːʒuəl/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "Tibetan",
           "zh": "adj. 西藏的；藏语的；藏族(人)的 n. 西藏人；藏族人；藏语",
           "phonetic": "/tɪˈbetn/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "Tibet",
           "zh": "西藏",
           "phonetic": "/tɪˈbet/",
           "kind": "word",
-          "proper": true
+          "proper": true,
+          "bold": false
         },
         {
           "en": "on earth",
           "zh": "(放在疑问词之后表示强调) 究竟；到底",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": true
         },
         {
           "en": "die out",
           "zh": "灭亡；逐渐消失",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": true
         },
         {
           "en": "aware of",
           "zh": "意识到；知道",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": true
         },
         {
           "en": "on average",
           "zh": "平均",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": true
         },
         {
           "en": "make progress",
           "zh": "取得进步",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": true
         },
         {
           "en": "concerned about",
           "zh": "对……关切的；为……担忧的",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": true
         },
         {
           "en": "adapt to",
           "zh": "适应",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": true
         },
         {
-          "en": "under pres sure",
+          "en": "under pressure",
           "zh": "在压力下；承受压力",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": true
         },
         {
           "en": "Tibetan antelope",
           "zh": "藏羚羊",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": false
         },
         {
           "en": "make out",
           "zh": "看清；听清；分清",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": true
         },
         {
           "en": "remind sb of sb/sth",
           "zh": "使某人想起(类似的人或物)",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": true
         },
         {
           "en": "watch over",
           "zh": "保护；照管；监督",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": true
         },
         {
           "en": "day and night",
           "zh": "日日夜夜；夜以继日",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": true
         },
         {
           "en": "due to",
           "zh": "由于；因为",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": true
         },
         {
           "en": "bird field guide",
           "zh": "鸟类图鉴",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": false
         },
         {
           "en": "search for",
           "zh": "搜索；查找",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": true
         },
         {
           "en": "Yangtze River Dolphin",
           "zh": "白",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": false
         },
         {
           "en": "stir up",
           "zh": "激起",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": true
         }
       ],
       "grammar": [
@@ -1082,381 +1256,444 @@
           "en": "blog",
           "zh": "n. 博客 vi. 写博客",
           "phonetic": "/blɒg/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "blogger",
           "zh": "n. 博客作者；博主",
           "phonetic": "/ˈblɒgə(r)/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "engine",
           "zh": "n. 引擎；发动机；火车头",
           "phonetic": "/ˈendʒɪn/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "chat",
           "zh": "vi. 聊天；闲聊",
           "phonetic": "/tʃæt/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "stream",
           "zh": "vt. 流播(不用下载直接在互联网上播放音视频)；流出 vi. 流动 n. 小河；溪流",
           "phonetic": "/striːm/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "identity",
           "zh": "n. 身份；个性",
           "phonetic": "/aɪˈdentəti/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "convenient",
           "zh": "adj. 方便的；近便的",
           "phonetic": "/kənˈviːniənt/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "cash",
           "zh": "n. 现金；金钱",
           "phonetic": "/kæʃ/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "update",
           "zh": "vt. 更新；向……提供最新信息；n. 更新；最新消息",
           "phonetic": "/ˌʌpˈdeɪt/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "database",
           "zh": "n. 数据库；资料库",
           "phonetic": "/ˈdeɪtəbeɪs/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "software",
           "zh": "n. 软件",
           "phonetic": "/ˈsɒftweə(r)/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "network",
           "zh": "n. (互联)网络；网状系统；人际网 vt. 将……连接成网络；联播 vi. 建立工作关系",
           "phonetic": "/ˈnetwɜː(r)k/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "stuck",
           "zh": "adj. 卡住；陷(入)；困(于)",
           "phonetic": "/stʌk/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "surf",
           "zh": "vt. &vi. 浏览；冲浪",
           "phonetic": "/sɜː(r)f/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "benefit",
           "zh": "n. 益处 vt. 使受益 vi. 得益于",
           "phonetic": "/ˈbenɪfɪt/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "distance",
           "zh": "n. 距离",
           "phonetic": "/ˈdɪstəns/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "inspire",
           "zh": "vt. 鼓舞；激励；启发思考",
           "phonetic": "/ɪnˈspaɪə(r)/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "access",
           "zh": "n. 通道；(使用、查阅、接近或面见的)机会 vt. 进入；使用；获取",
           "phonetic": "/ˈækses/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "charity",
           "zh": "n. 慈善；慈善机构(或组织)",
           "phonetic": "/ˈtʃærəti/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "tough",
           "zh": "adj. 艰难的；严厉的",
           "phonetic": "/tʌf/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "province",
           "zh": "n. 省",
           "phonetic": "/ˈprɒvɪns/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "conference",
           "zh": "n. 会议；研讨会；正式会谈",
           "phonetic": "/ˈkɒnfərəns/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "resident",
           "zh": "n. 居民；(美国的)住院医生 adj. (在某地)居住的",
           "phonetic": "/ˈrezɪdənt/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "plus",
           "zh": "conj. 而且；此外 n. 加号；优势 prep. 加；另加",
           "phonetic": "/plʌs/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "function",
           "zh": "n. 功能；作用；机能 vi. 起作用；正常工作；运转",
           "phonetic": "/ˈfʌŋkʃn/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "battery",
           "zh": "n. 电池",
           "phonetic": "/ˈbætri/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "confirm",
           "zh": "vt. 确认；使确信",
           "phonetic": "/kənˈfɜː(r)m/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "Wi-Fi",
           "zh": "n. 无线保真(用无线电波而非网线在计算机网络传输数据的系统)",
           "phonetic": "/ˈwaɪfaɪ/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "press",
           "zh": "vt. 按，压；敦促",
           "phonetic": "/pres/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "button",
           "zh": "n. 按钮；纽扣",
           "phonetic": "/ˈbʌtn/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "file",
           "zh": "n. 文件；文件夹；档案",
           "phonetic": "/faɪl/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "discount",
           "zh": "n. 折扣；vt. 打折",
           "phonetic": "/ˈdɪskaʊnt/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "account",
           "zh": "n. 账户；描述",
           "phonetic": "/əˈkaʊnt/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "click",
           "zh": "vt. &vi. 点击",
           "phonetic": "/klɪk/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "privacy",
           "zh": "n. 隐私；私密",
           "phonetic": "/ˈprɪvəsi; NAmE ˈpraɪv-/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "theft",
           "zh": "n. 偷(窃)；盗窃罪",
           "phonetic": "/θeft/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "rude",
           "zh": "adj. 粗鲁的；无礼的",
           "phonetic": "/ruːd/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "target",
           "zh": "n. 目标；对象；靶子 vt. 把……作为攻击目标",
           "phonetic": "/ˈtɑːgɪt/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "troll",
           "zh": "n. 发挑衅帖子的人；恶意挑衅的帖子",
           "phonetic": "/trɒl; NAmE trəʊl/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "cyberbully",
           "zh": "n. 网霸 vt. &vi. 网络欺凌",
           "phonetic": "/ˈsaɪbəbʊli/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "false",
           "zh": "adj. 假的；错误的",
           "phonetic": "/fɔːls/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "particular",
           "zh": "adj. 特定的；特别的；讲究的",
           "phonetic": "/pəˈtɪkjələ(r)/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "embarrassing",
           "zh": "adj. 让人难堪(尴尬；害羞)的",
           "phonetic": "/ɪmˈbærəsɪŋ/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "upset",
           "zh": "adj. 心烦的；苦恼的；沮丧的 vt. (upset, upset)使烦恼；使生气；搅乱",
           "phonetic": "/ʌpˈset/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "guideline",
           "zh": "n. 准则；指导原则",
           "phonetic": "/ˈgaɪdlaɪn/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "author",
           "zh": "n. 作者；作家",
           "phonetic": "/ˈɔːθə(r)/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "tip",
           "zh": "n. 忠告；诀窍；实用的提示",
           "phonetic": "/tɪp/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "familiar",
           "zh": "adj. 熟悉；熟知",
           "phonetic": "/fəˈmɪliə(r)/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "define",
           "zh": "vt. 给……下定义；界定；解释",
           "phonetic": "/dɪˈfaɪn/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "case",
           "zh": "n. 盒；箱；情况；案件",
           "phonetic": "/keɪs/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "Jan Tchamani",
           "zh": "简·夏曼尼",
           "phonetic": "/dʒæn ˈtʃæməni/",
           "kind": "word",
-          "proper": true
+          "proper": true,
+          "bold": false
         },
         {
           "en": "Birmingham",
           "zh": "伯明翰(英国城市)",
           "phonetic": "/ˈbɜːmɪŋəm; NAmE ˈbɜːrmɪŋhæm/",
           "kind": "word",
-          "proper": true
+          "proper": true,
+          "bold": false
         },
         {
           "en": "blog post",
           "zh": "博文；博客帖子",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": true
         },
         {
           "en": "search engine",
           "zh": "(互联网上的)搜索引擎",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": true
         },
         {
           "en": "identity card",
           "zh": "身份证",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": true
         },
         {
           "en": "keep sb company",
           "zh": "陪伴某人",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": true
         },
         {
           "en": "now that",
           "zh": "既然；由于",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": true
         },
         {
           "en": "go through",
           "zh": "经历；度过；通读",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": true
         },
         {
           "en": "in shape",
           "zh": "状况良好",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": true
         },
         {
           "en": "keep track of",
           "zh": "掌握……的最新消息； 了解……的动态",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": true
         },
         {
           "en": "make fun of",
           "zh": "取笑；戏弄",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": true
         },
         {
           "en": "keep (...) in mind",
           "zh": "牢记",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": true
         },
         {
           "en": "the World Wide Web (abbr. WWW)",
           "zh": "万维网；环球信息网",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": false
         }
       ],
       "grammar": [
@@ -1472,455 +1709,530 @@
           "zh": "孔子",
           "phonetic": "/kənˈfjuːʃəs/",
           "kind": "word",
-          "proper": true
+          "proper": true,
+          "bold": false
         },
         {
           "en": "mansion",
           "zh": "n. 公馆；宅第",
           "phonetic": "/ˈmænʃn/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "cemetery",
           "zh": "n. 墓地；公墓",
           "phonetic": "/ˈsemətri/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "philosophy",
           "zh": "n. 哲学",
           "phonetic": "/fəˈlɒsəfi/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "descendant",
           "zh": "n. 后裔；后代；子孙",
           "phonetic": "/dɪˈsendənt/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "individual",
           "zh": "adj. 单独的；个别的 n. 个人",
           "phonetic": "/ˌɪndɪˈvɪdʒuəl/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "heel",
           "zh": "n. 足跟；(脚、袜子、鞋等的)后跟",
           "phonetic": "/hiːl/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "Achilles'",
           "zh": "heel (喻)(希腊神话) 阿喀琉斯的脚跟，致命的弱点",
           "phonetic": "/əˈkɪliːz/",
           "kind": "word",
-          "proper": true
+          "proper": true,
+          "bold": false
         },
         {
           "en": "kingdom",
           "zh": "n. 王国；领域",
           "phonetic": "/ˈkɪŋdəm/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "chief",
           "zh": "adj. 最重要的；最高级别的 n. (公司或机构的)首领；酋长",
           "phonetic": "/tʃiːf/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "puzzle",
           "zh": "n. 谜；智力游戏；疑问 vt. 迷惑；使困惑",
           "phonetic": "/ˈpʌzl/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "nearby",
           "zh": "adj. 附近的；邻近的 adv. 在附近",
           "phonetic": "/ˌnɪəˈbaɪ/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "belong",
           "zh": "vi. 应在(某处)；适应",
           "phonetic": "/bɪˈlɒŋ/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "currency",
           "zh": "n. 通货；货币",
           "phonetic": "/ˈkʌrənsi/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "military",
           "zh": "adj. 军事的；军用的",
           "phonetic": "/ˈmɪlətri/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "defence",
           "zh": "n. 防御；保卫",
           "phonetic": "/dɪˈfens/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "legal",
           "zh": "adj. 法律的；合法的",
           "phonetic": "/ˈliːgl/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "surround",
           "zh": "vt. 围绕；包围",
           "phonetic": "/səˈraʊnd/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "evidence",
           "zh": "n. 证据；证明",
           "phonetic": "/ˈevɪdəns/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "achievement",
           "zh": "n. 成就；成绩；达到",
           "phonetic": "/əˈtʃiːvmənt/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "location",
           "zh": "n. 地方；地点；位置",
           "phonetic": "/ləʊˈkeɪʃn/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "conquer",
           "zh": "vt. 占领；征服；控制",
           "phonetic": "/ˈkɒŋkə(r)/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "battle",
           "zh": "n. 战役；搏斗 vi.& vt. 搏斗；奋斗",
           "phonetic": "/ˈbætl/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "port",
           "zh": "n. 港口(城市)",
           "phonetic": "/pɔːt/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "fascinating",
           "zh": "adj. 极有吸引力的；迷人的",
           "phonetic": "/ˈfæsɪneɪtɪŋ/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "charge",
           "zh": "n. 收费；指控；主管 vt. 收费；控告；充电",
           "phonetic": "/tʃɑːdʒ/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "announce",
           "zh": "vt. 宣布；通知；声称",
           "phonetic": "/əˈnaʊns/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "amount",
           "zh": "n. 金额；数量",
           "phonetic": "/əˈmaʊnt/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "gallery",
           "zh": "n. (艺术作品的)展览馆；画廊",
           "phonetic": "/ˈgæləri/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "approach",
           "zh": "n. 方法；途径；接近 vt. 接近；接洽；着手处理 vi. 靠近",
           "phonetic": "/əˈprəʊtʃ/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "ensure",
           "zh": "vt. 保证；确保；担保",
           "phonetic": "/ɪnˈʃʊə(r)/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "landscape",
           "zh": "n. (陆上，尤指乡村的)风景",
           "phonetic": "/ˈlændskeɪp/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "generous",
           "zh": "adj. 慷慨的；大方的；丰富的",
           "phonetic": "/ˈdʒenərəs/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "butter",
           "zh": "n. 黄油；奶油 vt. 涂黄油于",
           "phonetic": "/ˈbʌtə(r)/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "honey",
           "zh": "n. 蜂蜜",
           "phonetic": "/ˈhʌni/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "ancestor",
           "zh": "n. 祖宗；祖先",
           "phonetic": "/ˈænsestə(r)/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "position",
           "zh": "n. 位置；姿态；职位 vt. 安装；安置",
           "phonetic": "/pəˈzɪʃn/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "courtyard",
           "zh": "n. 庭院；院子",
           "phonetic": "/ˈkɔːtjɑːd/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "snack",
           "zh": "n. 点心；小吃",
           "phonetic": "/snæk/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "eager",
           "zh": "adj. 热切的；渴望的",
           "phonetic": "/ˈiːgə(r)/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "poet",
           "zh": "n. 诗人",
           "phonetic": "/ˈpəʊɪt/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "county",
           "zh": "n. (英国、爱尔兰的)郡；(美国的)县",
           "phonetic": "/ˈkaʊnti/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "feast",
           "zh": "n. 盛宴；宴会；节日",
           "phonetic": "/fiːst/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "roll",
           "zh": "vi. & vt. (使)翻滚；(使)滚动 n. 卷(轴)；翻滚",
           "phonetic": "/rəʊl/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "dot",
           "zh": "n. 点；小(圆)点vt. 加点；遍布",
           "phonetic": "/dɒt/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "cattle",
           "zh": "n. 牛",
           "phonetic": "/ˈkætl/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "roar",
           "zh": "vi. & n. 吼叫；咆哮",
           "phonetic": "/rɔː(r)/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "ocean",
           "zh": "n. 大海；海洋",
           "phonetic": "/ˈəʊʃn/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "scent",
           "zh": "n. 气味；气息",
           "phonetic": "/sent/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "greet",
           "zh": "vt. 问候；迎接",
           "phonetic": "/griːt/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "pub",
           "zh": "n. 酒吧；酒馆",
           "phonetic": "/pʌb/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "wine",
           "zh": "n. 葡萄酒；果酒",
           "phonetic": "/waɪn/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "beer",
           "zh": "n. (一杯)啤酒",
           "phonetic": "/bɪə(r)/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "stew",
           "zh": "n. 炖菜(有肉和蔬菜) vt. & vi. 炖；煨",
           "phonetic": "/stjuː/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "custom",
           "zh": "n. 风俗；习俗；习惯",
           "phonetic": "/ˈkʌstəm/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "sensory",
           "zh": "adj. 感觉的；感官的",
           "phonetic": "/ˈsensəri/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "striking",
           "zh": "adj. 引人注目的；显著的",
           "phonetic": "/ˈstraɪkɪŋ/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "transition",
           "zh": "n. 过渡；转变；变迁",
           "phonetic": "/trænˈzɪʃn; -ˈsɪʃn/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "crowd",
           "zh": "n. 人群；一群人；民众 vt. 挤满；使……拥挤",
           "phonetic": "/kraʊd/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "Wales",
           "zh": "威尔士(英国)",
           "phonetic": "/weɪlz/",
           "kind": "word",
-          "proper": true
+          "proper": true,
+          "bold": false
         },
         {
           "en": "Scotland",
           "zh": "苏格兰(英国)",
           "phonetic": "/ˈskɒtˌlənd/",
           "kind": "word",
-          "proper": true
+          "proper": true,
+          "bold": false
         },
         {
           "en": "Anglo-Saxon",
           "zh": "盎格鲁—撒克逊人",
           "phonetic": "/ˌæŋgləʊˈsæksn/",
           "kind": "word",
-          "proper": true
+          "proper": true,
+          "bold": false
         },
         {
           "en": "Viking",
           "zh": "n. 维京人；北欧海盗",
           "phonetic": "/ˈvaɪkɪŋ/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "Roman",
           "zh": "adj. 古罗马的；罗马的 n. 古罗马人；罗马市民",
           "phonetic": "/ˈrəʊmən/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "Irish",
           "zh": "adj. 爱尔兰的；爱尔兰人(或语)的 n. 爱尔兰语",
           "phonetic": "/ˈaɪrɪʃ/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "join ... to ...",
           "zh": "把……和……连接或联结起来",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": true
         },
         {
           "en": "break away (from sb/sth)",
           "zh": "脱离；背叛；逃脱",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": true
         },
         {
           "en": "belong to",
           "zh": "属于",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": true
         },
         {
           "en": "as well as",
           "zh": "同(一样也)；和；还",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": true
         },
         {
           "en": "keep your eyes open (for)",
           "zh": "留心；留意",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": true
         },
         {
           "en": "Northern Ireland",
           "zh": "北爱尔兰(英国)",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": false
         },
         {
           "en": "the Normans",
           "zh": "诺曼人",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": false
         },
         {
           "en": "Battle of Hastings",
           "zh": "黑斯廷斯战役",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": false
         },
         {
           "en": "Van Gogh",
           "zh": "梵高(荷兰画家)",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": false
         },
         {
           "en": "the Emerald Isle",
           "zh": "绿宝石岛(爱尔兰的别称)",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": false
         }
       ],
       "grammar": [
@@ -1935,460 +2247,536 @@
           "en": "classical",
           "zh": "adj. 古典的；经典的",
           "phonetic": "/ˈklæsɪkl/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "hip-hop",
           "zh": "n. 嘻哈音乐；嘻哈文化",
           "phonetic": "/ˈhɪphɒp/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "techno",
           "zh": "n. 泰克诺音乐 (一种节奏快、 通常无歌声相伴的音乐)",
           "phonetic": "/ˈteknəʊ/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "energy",
           "zh": "n. 能源；能量；精力",
           "phonetic": "/ˈenədʒi/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "soul",
           "zh": "n. 灵魂；心灵",
           "phonetic": "/səʊl/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "bagpipes",
           "zh": "n. [pl.]风笛",
           "phonetic": "/ˈbægpaɪps/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "stringed",
           "zh": "adj. 有弦的",
           "phonetic": "/strɪŋd/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "virtual",
           "zh": "adj. 很接近的；事实上的；虚拟的",
           "phonetic": "/ˈvɜːtʃuəl/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "composition",
           "zh": "n. 成分；(音乐、艺术、诗歌的)作品",
           "phonetic": "/ˌkɒmpəˈzɪʃn/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "opportunity",
           "zh": "n. 机会；时机",
           "phonetic": "/ˌɒpəˈtjuːnəti/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "perform",
           "zh": "vi. & vt. 表演；履行；执行",
           "phonetic": "/pəˈfɔː(r)m/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "performance",
           "zh": "n. 表演；演技；表现",
           "phonetic": "/pəˈfɔː(r)məns/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "performer",
           "zh": "n. 表演者；演员",
           "phonetic": "/pəˈfɔː(r)mə(r)/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "onto",
           "zh": "prep. (朝)向",
           "phonetic": "/ˈɒntə/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "studio",
           "zh": "n. 演播室；(音乐的)录音棚；工作室",
           "phonetic": "/ˈstjuːdiəʊ/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "ordinary",
           "zh": "adj. 普通的；平凡的",
           "phonetic": "/ˈɔːdnri/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "enable",
           "zh": "vt. 使能够；使可能",
           "phonetic": "/ɪˈneɪbl/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "prove",
           "zh": "vt. 证明；展现",
           "phonetic": "/pruːv/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "award",
           "zh": "vt. 授予 n. 奖品",
           "phonetic": "/əˈwɔːd/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "composer",
           "zh": "n. 作曲者；作曲家",
           "phonetic": "/kəmˈpəʊzə(r)/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "conductor",
           "zh": "n. (乐队、合唱团等的)指挥；(公共汽车的)售票员",
           "phonetic": "/kənˈdʌktə(r)/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "original",
           "zh": "adj. 原来的；独创的；原作的 n. 原件；原作",
           "phonetic": "/əˈrɪdʒənl/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "phenomenon (pl. phenomena)",
           "zh": "n. 现象",
           "phonetic": "/fəˈnɒmɪnən/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "stage",
           "zh": "n. (发展或进展的)时期；阶段； (多指剧场中的)舞台",
           "phonetic": "/steɪdʒ/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "altogether",
           "zh": "adv. (用以强调)全部；总共",
           "phonetic": "/ˌɔːltəˈgeðə(r)/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "thus",
           "zh": "adv. 如此；因此",
           "phonetic": "/ðʌs/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "band",
           "zh": "n. 乐队；带子",
           "phonetic": "/bænd/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "rap",
           "zh": "n. 快速敲击；说唱音乐 vi. & vt. 敲击；(说唱歌中的)念白",
           "phonetic": "/ræp/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "nowadays",
           "zh": "adv. 现在；目前",
           "phonetic": "/ˈnaʊədeɪz/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "gradual",
           "zh": "adj. 逐渐的；渐进的",
           "phonetic": "/ˈgrædʒuəl/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "capable",
           "zh": "adj. 有能力的；有才能的",
           "phonetic": "/ˈkeɪpəbl/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "relief",
           "zh": "n. (焦虑、痛苦的)减轻或消除； (不快过后的)宽慰、轻松或解脱",
           "phonetic": "/rɪˈliːf/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "cure",
           "zh": "vt. 治愈；治好(疾病)；解决(问题) n. 药物；治疗；(解决问题、改善糟糕情况的)措施",
           "phonetic": "/kjʊə(r)/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "absorbed in sth/sb",
           "zh": "adj. 被……吸引住；专心致志",
           "phonetic": "/əbˈsɔːbd/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "previous",
           "zh": "adj. 先前的；以往的",
           "phonetic": "/ˈpriːviəs/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "unemployed",
           "zh": "adj. 失业的；待业的",
           "phonetic": "/ˌʌnɪmˈplɔɪd/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "romantic",
           "zh": "adj. 浪漫的 n. 浪漫的人",
           "phonetic": "/rəʊˈmæntɪk/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "album",
           "zh": "n. 相册；集邮簿；音乐专辑",
           "phonetic": "/ˈælbəm/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "impact",
           "zh": "n. 巨大影响；强大作用；冲击力",
           "phonetic": "/ˈɪmpækt/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "aim",
           "zh": "n. 目的；目标 vi. & vt. 力求达到；力争做到；瞄准 vt. 目的是；旨在",
           "phonetic": "/eɪm/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "equipment",
           "zh": "n. 设备；装备",
           "phonetic": "/ɪˈkwɪpmənt/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "talent",
           "zh": "n. 天才；天资；天赋",
           "phonetic": "/ˈtælənt/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "piano",
           "zh": "n. 钢琴",
           "phonetic": "/piˈænəʊ/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "assume",
           "zh": "vt. 以为；假设",
           "phonetic": "/əˈsjuːm/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "addition",
           "zh": "n. 添加；加法；增加物",
           "phonetic": "/əˈdɪʃn/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "disease",
           "zh": "n. (疾)病",
           "phonetic": "/dɪˈziːz/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "ache",
           "zh": "vi. & n. 疼痛",
           "phonetic": "/eɪk/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "treatment",
           "zh": "n. 治疗；对待；处理",
           "phonetic": "/ˈtriːtmənt/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "lean",
           "zh": "vt. (leant, leant 或 leaned, leaned) 依靠；倾斜",
           "phonetic": "/liːn/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "moreover",
           "zh": "adv. 而且；此外",
           "phonetic": "/mɔːrˈəʊvə(r)/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "satisfaction",
           "zh": "n. 满足；满意；欣慰",
           "phonetic": "/ˌsætɪsˈfækʃn/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "being",
           "zh": "n. 身心；存在；生物",
           "phonetic": "/ˈbiːɪŋ/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "various",
           "zh": "adj. 各种不同的；各种各样的",
           "phonetic": "/ˈveəriəs/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "somehow",
           "zh": "adv. 以某种方式(或方法)；不知怎么地",
           "phonetic": "/ˈsʌmhaʊ/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "rhetorical",
           "zh": "adj. 修辞的",
           "phonetic": "/rɪˈtɒrɪkl/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "metaphor",
           "zh": "n. 暗喻；隐喻",
           "phonetic": "/ˈmetəfə(r)/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "personification",
           "zh": "n. 拟人；人格化；化身",
           "phonetic": "/pəˌsɒnɪfɪˈkeɪʃn/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "repetition",
           "zh": "n. 重复；重做",
           "phonetic": "/ˌrepəˈtɪʃn/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "simile",
           "zh": "n. 明喻",
           "phonetic": "/ˈsɪməli/",
-          "kind": "word"
+          "kind": "word",
+          "bold": false
         },
         {
           "en": "outline",
           "zh": "n. & vt. 概述；概要",
           "phonetic": "/ˈaʊtlaɪn/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "reaction",
           "zh": "n. 反应；回应",
           "phonetic": "/riˈækʃn/",
-          "kind": "word"
+          "kind": "word",
+          "bold": true
         },
         {
           "en": "Nevada",
           "zh": "内华达州(美国)",
           "phonetic": "/nəˈvɑːdə/",
           "kind": "word",
-          "proper": true
+          "proper": true,
+          "bold": false
         },
         {
           "en": "Mozart",
           "zh": "莫扎特",
           "phonetic": "/ˈməʊtsɑː(r)t/",
           "kind": "word",
-          "proper": true
+          "proper": true,
+          "bold": false
         },
         {
           "en": "UNICEF (United Nations Children's Fund)",
           "zh": "联合国儿童基金会",
           "phonetic": "/ˈjuːnɪsef/",
           "kind": "word",
-          "proper": true
+          "proper": true,
+          "bold": false
         },
         {
           "en": "stringed instrument",
           "zh": "弦乐器",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": false
         },
         {
           "en": "virtual choir",
           "zh": "虚拟合唱团",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": true
         },
         {
           "en": "fall in love with",
           "zh": "爱上",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": true
         },
         {
           "en": "set sth up",
           "zh": "安装好(设备或机器)",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": true
         },
         {
           "en": "try out",
           "zh": "参加……选拔(或试演)",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": true
         },
         {
           "en": "in addition (to sb/sth)",
           "zh": "除……以外(还)",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": true
         },
         {
           "en": "from (then) on",
           "zh": "从(那)时起",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": true
         },
         {
           "en": "get through",
           "zh": "(设法)处理；完成",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": true
         },
         {
           "en": "Eric Whitacre",
           "zh": "埃里克·惠塔克",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": false
         },
         {
           "en": "Lux Aurumque",
           "zh": "《金色光芒》(歌曲名)",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": false
         },
         {
           "en": "Las Vegas",
           "zh": "拉斯维加斯(美国城市)",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": false
         },
         {
           "en": "John A. Logan",
           "zh": "约翰·洛根",
           "phonetic": "",
-          "kind": "phrase"
+          "kind": "phrase",
+          "bold": false
         }
       ],
       "grammar": [

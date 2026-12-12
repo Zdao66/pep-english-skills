@@ -5,9 +5,9 @@
 用法示例：
   python3 query_vocab.py --list
   python3 query_vocab.py --unit-options 必修二 选必二
-  python3 query_vocab.py 必修一 U1
+  python3 query_vocab.py --bold-only 必修一 U1
   python3 query_vocab.py 选必二 U1 U2
-  python3 query_vocab.py --multi "必修二:U1,U2" "选必二:U1"
+  python3 query_vocab.py --bold-only --multi "必修二:U1,U2" "选必二:U1"
 """
 
 import argparse
@@ -28,7 +28,7 @@ BOOK_FILES = [
     ("07_选择性必修第四册.json", "选择性必修第四册", "选必四", ["选必四", "选修四", "选必4", "选修4", "选择性必修第四册", "选择性必修4", "xb4", "xx4", "7"]),
 ]
 
-# 补全选必二~四缺失的官方英文单元主题名
+# 补全缺失官方英文单元主题名时的兜底映射
 EXTRA_THEMES = {
     "选择性必修第二册": {
         "Unit 1": "Science and Scientists",
@@ -86,22 +86,38 @@ def match_unit(unit_title: str, query: str) -> bool:
     return q == ut or ut.startswith(q)
 
 
+def filter_unit_words(unit: dict, bold_only: bool) -> list[dict]:
+    words = unit.get("words", [])
+    if bold_only:
+        return [w for w in words if w.get("bold")]
+    return words
+
+
+def format_word_line(idx: int, w: dict) -> str:
+    tag = "[黑体]" if w.get("bold") else "[非黑体]"
+    return f"{idx:02d}. {tag} {w.get('en', '')}  {w.get('phonetic', '')}  |  {w.get('zh', '')}"
+
+
 def list_all():
     total_units = 0
     total_words = 0
+    total_bold = 0
     print("人教版（2019）高中英语全套 7 册内置词库目录：")
     for fname, cname, short_name, _ in BOOK_FILES:
         data = json.loads((RES_DIR / fname).read_text(encoding="utf-8"))
         units = data.get("units", [])
         w_cnt = sum(len(u.get("words", [])) for u in units)
+        b_cnt = sum(sum(1 for w in u.get("words", []) if w.get("bold")) for u in units)
         total_units += len(units)
         total_words += w_cnt
+        total_bold += b_cnt
         u_desc = ", ".join(
-            f"{format_unit_label(cname, short_name, u.get('title', '')).replace(short_name + ' ', '')}({len(u.get('words', []))})"
+            f"{format_unit_label(cname, short_name, u.get('title', '')).replace(short_name + ' ', '')}"
+            f"(黑体{sum(1 for w in u.get('words', []) if w.get('bold'))}/{len(u.get('words', []))})"
             for u in units
         )
-        print(f"- {short_name}（{cname}）：{len(units)} 单元，{w_cnt} 词  [{u_desc}]")
-    print(f"合计：{len(BOOK_FILES)} 册，{total_units} 个单元，{total_words} 条词汇。")
+        print(f"- {short_name}（{cname}）：{len(units)} 单元，黑体 {b_cnt} / 共 {w_cnt} 词  [{u_desc}]")
+    print(f"合计：{len(BOOK_FILES)} 册，{total_units} 个单元，{total_words} 条词汇（其中教材黑体课标词 {total_bold} 条）。")
 
 
 def show_unit_options(books: list[str], as_json: bool = False):
@@ -111,8 +127,10 @@ def show_unit_options(books: list[str], as_json: bool = False):
         data = json.loads(fpath.read_text(encoding="utf-8"))
         opts = []
         for u in data.get("units", []):
+            words = u.get("words", [])
+            b_cnt = sum(1 for w in words if w.get("bold"))
             label = format_unit_label(cname, short_name, u.get("title", ""))
-            opts.append(f"{label}（{len(u.get('words', []))}词）")
+            opts.append(f"{label}（黑体{b_cnt} / 共{len(words)}词）")
         grouped.append({"book": short_name, "full_name": cname, "options": opts})
 
     if as_json:
@@ -125,7 +143,7 @@ def show_unit_options(books: list[str], as_json: bool = False):
             print(f"  - {opt}")
 
 
-def print_units(book_query: str, unit_queries: list[str], as_json: bool = False):
+def print_units(book_query: str, unit_queries: list[str], as_json: bool = False, bold_only: bool = False):
     fpath, cname, short_name = resolve_book(book_query)
     data = json.loads(fpath.read_text(encoding="utf-8"))
     units = data.get("units", [])
@@ -133,8 +151,10 @@ def print_units(book_query: str, unit_queries: list[str], as_json: bool = False)
     if not unit_queries:
         print(f"{short_name}（{cname}，共 {len(units)} 单元）：")
         for u in units:
+            words = u.get("words", [])
+            b_cnt = sum(1 for w in words if w.get("bold"))
             label = format_unit_label(cname, short_name, u.get("title", ""))
-            print(f"  - {label}：{len(u.get('words', []))} 词")
+            print(f"  - {label}：黑体 {b_cnt} / 共 {len(words)} 词")
         return
 
     selected = []
@@ -148,18 +168,26 @@ def print_units(book_query: str, unit_queries: list[str], as_json: bool = False)
                 selected.append(h)
 
     if as_json:
-        print(json.dumps({"book": cname, "short_name": short_name, "units": selected}, ensure_ascii=False, indent=2))
+        out_units = []
+        for u in selected:
+            u_copy = dict(u)
+            u_copy["words"] = filter_unit_words(u, bold_only)
+            out_units.append(u_copy)
+        print(json.dumps({"book": cname, "short_name": short_name, "bold_only": bold_only, "units": out_units}, ensure_ascii=False, indent=2))
         return
 
     for u in selected:
-        words = u.get("words", [])
+        all_words = u.get("words", [])
+        b_cnt = sum(1 for w in all_words if w.get("bold"))
+        words = filter_unit_words(u, bold_only)
         label = format_unit_label(cname, short_name, u.get("title", ""))
-        print(f"=== {label}（共 {len(words)} 词条）===")
+        scope_note = f"仅黑体课标词，共 {len(words)} 条 / 全单元 {len(all_words)} 词" if bold_only else f"共 {len(words)} 词条，其中黑体 {b_cnt} 条"
+        print(f"=== {label}（{scope_note}）===")
         for idx, w in enumerate(words, 1):
-            print(f"{idx:02d}. {w.get('en', '')}  {w.get('phonetic', '')}  |  {w.get('zh', '')}")
+            print(format_word_line(idx, w))
 
 
-def run_multi(specs: list[str], as_json: bool = False):
+def run_multi(specs: list[str], as_json: bool = False, bold_only: bool = False):
     results = []
     for spec in specs:
         if ":" in spec:
@@ -183,11 +211,15 @@ def run_multi(specs: list[str], as_json: bool = False):
                     if h not in selected:
                         selected.append(h)
         for u in selected:
+            u_copy = dict(u)
+            u_copy["total_count"] = len(u.get("words", []))
+            u_copy["bold_count"] = sum(1 for w in u.get("words", []) if w.get("bold"))
+            u_copy["words"] = filter_unit_words(u, bold_only)
             results.append({
                 "book": cname,
                 "short_name": short_name,
                 "label": format_unit_label(cname, short_name, u.get("title", "")),
-                "unit": u,
+                "unit": u_copy,
             })
 
     if as_json:
@@ -195,17 +227,24 @@ def run_multi(specs: list[str], as_json: bool = False):
         return
 
     for item in results:
-        words = item["unit"].get("words", [])
-        print(f"=== {item['label']}（共 {len(words)} 词条）===")
+        u = item["unit"]
+        words = u.get("words", [])
+        scope_note = (
+            f"仅黑体课标词，共 {len(words)} 条 / 全单元 {u['total_count']} 词"
+            if bold_only
+            else f"共 {len(words)} 词条，其中黑体 {u['bold_count']} 条"
+        )
+        print(f"=== {item['label']}（{scope_note}）===")
         for idx, w in enumerate(words, 1):
-            print(f"{idx:02d}. {w.get('en', '')}  {w.get('phonetic', '')}  |  {w.get('zh', '')}")
+            print(format_word_line(idx, w))
 
 
 def main():
     parser = argparse.ArgumentParser(description="检索内置人教版高中英语全套单词库")
-    parser.add_argument("--list", action="store_true", help="列出全套 7 册 36 单元目录与词数统计")
+    parser.add_argument("--list", action="store_true", help="列出全套 7 册 36 单元目录与黑体/总词数统计")
     parser.add_argument("--unit-options", nargs="+", metavar="BOOK", help="按所选册别输出带册别前缀的弹窗单元选项")
     parser.add_argument("--multi", nargs="+", metavar="BOOK:U1,U2", help="跨册批量查询多个单元（如：\"必修二:U1,U2\" \"选必二:U1\"）")
+    parser.add_argument("--bold-only", action="store_true", help="仅输出教材黑体课标词与短语（过滤非黑体认知词与专有名词）")
     parser.add_argument("book", nargs="?", help="册别（如：必修一、必修2、选必二、选修四）")
     parser.add_argument("units", nargs="*", help="单元（如：U1、Unit 2、Welcome；留空则输出整册各单元摘要）")
     parser.add_argument("--json", action="store_true", help="以 JSON 格式输出")
@@ -215,13 +254,13 @@ def main():
         show_unit_options(args.unit_options, as_json=args.json)
         return
     if args.multi:
-        run_multi(args.multi, as_json=args.json)
+        run_multi(args.multi, as_json=args.json, bold_only=args.bold_only)
         return
     if args.list or not args.book:
         list_all()
         return
 
-    print_units(args.book, args.units, as_json=args.json)
+    print_units(args.book, args.units, as_json=args.json, bold_only=args.bold_only)
 
 
 if __name__ == "__main__":
