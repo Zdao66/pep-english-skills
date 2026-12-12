@@ -4,7 +4,7 @@
 
 > The Affiliated High School of Fujian Normal University (FJNU) has officially entered the Great AI Era—teachers use AI to grade papers, assign homework, make slides, and run AI learning analytics on AI-compiled data… Honestly, there's nothing wrong with that. So I had AI reverse-engineer FJNU's English exam patterns and built this skill so an AI agent can generate practice papers in the school's exact style. As everyone knows, FJNU loves testing basic drills, subjective questions, and rote dictation that are basically deadweight for the actual Gaokao—and those questions drove me crazy. So I built this skill to make reviewing easier.
 
-Agent Skills for **DeepSeek Harness** and any AI agent compatible with the `SKILL.md` specification. Built for Chinese senior high school English teachers and learners, bundling the full **PEP (2019) Senior High English vocabulary corpus across 7 books and 36 units (Compulsory 1–3 & Selective Compulsory 1–4, 2,731 entries)**.
+Agent Skills for **DeepSeek Harness** and any AI agent compatible with the `SKILL.md` specification. Built for Chinese senior high school English teachers and learners, bundling the full **PEP (2019) Senior High English vocabulary corpus across 7 books and 36 units (Compulsory 1–3 & Selective Compulsory 1–4, 2,622 entries)**.
 
 ## Included Skills
 
