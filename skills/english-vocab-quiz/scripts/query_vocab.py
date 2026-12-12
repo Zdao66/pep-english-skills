@@ -94,8 +94,7 @@ def filter_unit_words(unit: dict, bold_only: bool) -> list[dict]:
 
 
 def format_word_line(idx: int, w: dict) -> str:
-    tag = "[黑体]" if w.get("bold") else "[非黑体]"
-    return f"{idx:02d}. {tag} {w.get('en', '')}  {w.get('phonetic', '')}  |  {w.get('zh', '')}"
+    return f"{idx:02d}. {w.get('en', '')}  {w.get('phonetic', '')}  |  {w.get('zh', '')}"
 
 
 def list_all():

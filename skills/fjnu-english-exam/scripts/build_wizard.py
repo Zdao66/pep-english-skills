@@ -4,7 +4,7 @@
 
 Supports both DeepSeek Harness (`--format dsh`, default, `ask_user_question`
 schema) and generic clients (`--format generic`, `ask_question` schema) so
-users can select cross-book units + section types + FJNU-native volume +
+users can select cross-book units + vocab scope + section types + FJNU-native volume +
 difficulty in ONE popup, with identical card structure across models.
 
 Usage examples:
@@ -109,6 +109,14 @@ DEFAULT_UNIT_GROUPS = [
 ]
 
 GENERIC_CONFIG_TEMPLATES = {
+    "vocab_scope": {
+        "question": "词汇与拼写考查是否包含教材非黑体（白体）词？",
+        "is_multi_select": False,
+        "options": [
+            "(Recommended) 仅黑体课标核心词（单句拼写与词形转换仅考教材黑体课标词）",
+            "包含非黑体词（全单元含白体拓展词一并考查）",
+        ],
+    },
     "sections": {
         "question": "本次试卷包含哪些题型板块？",
         "is_multi_select": True,
@@ -146,6 +154,22 @@ GENERIC_CONFIG_TEMPLATES = {
 }
 
 DSH_CONFIG_TEMPLATES = {
+    "vocab_scope": {
+        "id": "vocab_scope",
+        "header": "词汇范围",
+        "question": "词汇与拼写考查是否包含教材非黑体（白体）词？",
+        "multi_select": False,
+        "options": [
+            {
+                "label": "仅黑体课标核心词（推荐）",
+                "description": "单句拼写、词形转换与完成句子仅考教材黑体课标词，不默写非黑体认知词",
+            },
+            {
+                "label": "包含非黑体词（全单元覆盖）",
+                "description": "教材白体拓展词也纳入词汇与拼写考查范围",
+            },
+        ],
+    },
     "sections": {
         "id": "sections",
         "header": "题型板块",
@@ -206,7 +230,7 @@ DSH_CONFIG_TEMPLATES = {
     },
 }
 
-VALID_SKIP_KEYS = {"units", "bx_units", "xb12_units", "xb34_units", "sections", "volume", "difficulty"}
+VALID_SKIP_KEYS = {"units", "bx_units", "xb12_units", "xb34_units", "vocab_scope", "sections", "volume", "difficulty"}
 
 
 def resolve_book(query: str) -> tuple[str, list[str]]:
@@ -274,7 +298,7 @@ def build_payload(fmt: str, book_queries: list[str] | None, skip_keys: set[str])
                 questions.append(make_unit_question(fmt, key, header, title, opts))
 
     cfg_map = DSH_CONFIG_TEMPLATES if fmt == "dsh" else GENERIC_CONFIG_TEMPLATES
-    for key in ("sections", "volume", "difficulty"):
+    for key in ("vocab_scope", "sections", "volume", "difficulty"):
         if key not in skip_keys:
             questions.append(cfg_map[key])
 
@@ -299,7 +323,7 @@ def main():
         "--skip",
         type=str,
         default="",
-        help="逗号分隔要跳过的维度（units,bx_units,xb12_units,xb34_units,sections,volume,difficulty）",
+        help="逗号分隔要跳过的维度（units,bx_units,xb12_units,xb34_units,vocab_scope,sections,volume,difficulty）",
     )
     args = parser.parse_args()
 
