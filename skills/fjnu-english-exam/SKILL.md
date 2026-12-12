@@ -66,7 +66,7 @@ user-invocable: true
    python3 "{vocab_skill_root}/scripts/query_vocab.py" --multi "选必一:U4,U5" "选必二:U1,U2"
    ```
 2. 阅读题型配分、跨册均衡命题规范与完整 JSON Schema：[fjnu_paper_blueprint.md](./references/fjnu_paper_blueprint.md)。
-3. 将精校后的全卷题干、答案、解析与范文写入宿主 scratch 目录或 `/tmp/fjnu-english-exam/<stem>.json`（绝不把 `.json`/`.html`/`.py` 临时文件写入用户工作区）。严禁照搬机翻词典释义，跨册出卷须兼顾各册各单元高频词、短语与语法点均衡分布。根据用户在 Step 1 中选择的 `vocab_scope` 决定选词范围：若选择“仅黑体课标核心词（推荐）”，单句拼写、词性转换与完成句子均以 `--bold-only` 结果为准（如需全单元背景词辅助阅读或完形语境，可另行不加 `--bold-only` 参考）；若选择“包含非黑体词（全单元覆盖）”，直接不加 `--bold-only` 拉取全单元词汇并一并纳入命题。
+3. 将精校后的全卷题干、答案、解析与范文写入宿主 scratch 目录或 `/tmp/fjnu-english-exam/<stem>.json`（绝不把 `.json`/`.html`/`.py` 临时文件写入用户工作区）。严禁照搬机翻词典释义，跨册出卷须兼顾各册各单元高频词、短语与语法点均衡分布。根据用户在 Step 1 中选择的 `vocab_scope` 决定选词范围：若选择“仅黑体课标核心词（推荐）”，单句拼写、词性转换与完成句子均以 `--bold-only` 结果为准（如需全单元背景词辅助阅读或完形语境，可另行不加 `--bold-only` 参考）；若选择“包含非黑体词（全单元覆盖）”，直接不加 `--bold-only` 拉取全单元词汇并一并纳入命题。`query_vocab.py` 输出行首的 `[黑体]` / `[非黑体]` 仅供命题选词内部参考，**严禁将 `[黑体]`、`[非黑体]`、“黑体/白体”等标签显示在试卷题目、题干提示、中文释义或参考答案与解析中**。
 
 ### Step 3：生成 Word（`.docx`）与打印 PDF（`.pdf`）
 运行 [generate_exam.py](./scripts/generate_exam.py)：
